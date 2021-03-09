@@ -405,9 +405,10 @@ When you shutdown your instance any data that is on a non-persistent disk goes a
 
 ## Post-workshop survey
 
-:::success
+
 [Please fill out our post workshop survey!](https://forms.gle/2tGthbddRCQ72vQG9)
-:::
+
+
 ## Questions and comments?
 
 We'll send around this link via e-mail -- please do fill it out, thank you!
