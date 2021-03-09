@@ -1,8 +1,12 @@
-When: Friday, Jan 29th, from 11:00am - 1:00pm PST
-Instructors: Abhijna Parigi and Jose Sanchez
-Moderator: Saranya Canchi
+**When:** Friday, Jan 29th, from 11:00am - 1:00pm PST
 
-Zoom: https://zoom.us/j/91803891595
+**Instructors:** Abhijna Parigi and Jose Sanchez
+
+**Moderator:** Saranya Canchi
+
+**Helpers:** Marisa Lim, Jeremy Walter
+
+**Zoom:** https://zoom.us/j/91803891595
 
 :speech_balloon: Please fill out our [pre-workshop survey](https://docs.google.com/forms/d/e/1FAIpQLSd7SuaESZ0g8MZswdgxlnjC6m8r5fQUcyH6QYMzN2RW4mjCew/viewform)!
 
