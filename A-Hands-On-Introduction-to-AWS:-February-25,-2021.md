@@ -1,10 +1,12 @@
-Thursday , Feb 25th, from 11:00am - 1:00pm PST 
+**When:** Thursday , Feb 25th, from 11:00am - 1:00pm PST 
 
-Instructors: Abhijna Parigi and Saranya Canchi
+**Instructors:** Abhijna Parigi and Saranya Canchi
 
-Moderator: Marisa Lim
+**Moderator:** Marisa Lim
 
-Zoom: https://zoom.us/j/7575820324?pwd=d2UyMEhYZGNiV3kyUFpUL1EwQmthQT09
+**Helpers:** Jose Sanchez, Jeremy Walter
+
+**Zoom:** https://zoom.us/j/7575820324?pwd=d2UyMEhYZGNiV3kyUFpUL1EwQmthQT09
 
  - [ ] Please fill out our [pre-workshop survey](https://forms.gle/TNhgV1KYCHgRKr1v6)!
 
