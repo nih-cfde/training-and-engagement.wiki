@@ -385,39 +385,41 @@ fastqc ERR458493.fastq.gz
 
 ## Exercise 1 :writing_hand: 
 
-- **First**, install the `blast` software with version 2.9.0 using conda. 
+**First**, install the `blast` software with version 2.9.0 using conda. 
 
 **Hint!**
 
-:bulb: You can use one of these approaches to install `blast`:
+ :bulb: You can use one of these approaches to install `blast`:
+
    - install the software in an existing env using `conda install -y <name of the software>`
    - create a new env using `conda create -y --name <name of env> <software to install>`
 
 
-- **Second**, try this example BLAST analysis in the conda environment. In this example, we are comparing the sequence similarity of a mouse protein sequence to a reference zebra fish sequence - as you might imagine, they are not that similar! 
+**Second**, try this example BLAST analysis in the conda environment. In this example, we are comparing the sequence similarity of a mouse protein sequence to a reference zebra fish sequence - as you might imagine, they are not that similar! 
 But for today, this exercise will demonstrate running a quick analysis in a conda environment and bonus points if you find out how similar/dissimilar they are! (More details on BLAST and what each step is for [here](https://training.nih-cfde.org/en/latest/Bioinformatics-Skills/Command-Line-BLAST/BLAST4/)). 
 Run each line of code below in the terminal:
 
-    - Make a directory for the exercise files:
+ - Make a directory for the exercise files:
+
     ```bash=
     mkdir exercise1
     cd exercise1
     ```
-    - Download with `curl` command and unzip data files:
+ - Download with `curl` command and unzip data files:
     ```bash=3
     curl -o mouse.1.protein.faa.gz -L https://osf.io/v6j9x/download
     curl -o zebrafish.1.protein.faa.gz -L https://osf.io/68mgf/download
     gunzip *.faa.gz
     ```
-    - Subset the data for a test run:
+ - Subset the data for a test run:
     ```bash=6
     head -n 11 mouse.1.protein.faa > mm-first.faa
     ```
-    - Format zebra fish sequence as the blast database to search against:
+ - Format zebra fish sequence as the blast database to search against:
     ```bash=7
     makeblastdb -in zebrafish.1.protein.faa -dbtype prot
     ```
-    - Run a protein blast search with `blastp`!
+ - Run a protein blast search with `blastp`!
     ```bash=8
     blastp -query mm-first.faa -db zebrafish.1.protein.faa -out mm-first.x.zebrafish.txt -outfmt 6
     ```
@@ -448,6 +450,7 @@ conda install --revision 1
 Earlier, we installed an older version of trimmomatic (0.36). Try updating it to the most recent version and then revert back to the old version. 
 
 **Hint!**
+
   :bulb: You can do this exercise in any of the conda environments we created earlier with trimmomatic. You can update software with `conda  update <software name>`
 
 ---
