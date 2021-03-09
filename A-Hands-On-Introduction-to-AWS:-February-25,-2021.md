@@ -1,32 +1,24 @@
-# Hands-on intro to Amazon Web Services (workshop notes)
-
 Thursday , Feb 25th, from 11:00am - 1:00pm PST
 Instructors: Abhijna Parigi and Saranya Canchi
 Moderator: Marisa Lim
 
 Zoom: https://zoom.us/j/7575820324?pwd=d2UyMEhYZGNiV3kyUFpUL1EwQmthQT09
 
-:::success
-:speech_balloon: Please fill out our [pre-workshop survey](https://forms.gle/TNhgV1KYCHgRKr1v6)!
-:::
+ - [ ] Please fill out our [pre-workshop survey](https://forms.gle/TNhgV1KYCHgRKr1v6)!
+
 
 ## Description
 
 This 2 hour hands-on tutorial will introduce you to creating a computer "in the cloud" and logging into it, via Amazon Web Services. We'll create a small general-purpose Linux computer, connect to it, and run a small job while discussing the concepts and technologies involved.
 
-[toc]
-
-
-:::warning
-
-:computer: Links for moderator to share with participants:
+Links for moderator to share with participants:
 
 - [ ] [Pre-workshop survey](https://forms.gle/TNhgV1KYCHgRKr1v6)
 - [ ] [Workshop notes link](https://hackmd.io/jTqsKMSZRU-L6NkJM4fZew?view)
 - [ ] [mobaXterm install link](https://mobaxterm.mobatek.net/)
 - [ ] [AWS lessons](https://training.nih-cfde.org/en/latest/Bioinformatics-Skills/Introduction_to_Amazon_Web_Services/introtoaws1/) 
 - [ ] [Post-workshop survey](https://forms.gle/2tGthbddRCQ72vQG9)
-:::
+
 
 ## Hello!
 
@@ -46,10 +38,8 @@ So, please ask lots of questions, and even the ones we can't answer yet we'll fi
 Today, everything you do will be paid for by us (well, the NIH). In the future, if you create your own AWS account, you'll have to put your own credit card on it. We'd be happy to answer questions about how to pay for AWS - we've used invoicing as well as credit cards.
 
 
+ _**Your free login credentials will work for the next 24 hours !**_
 
-:::warning
-:smiley_cat: Your free login credentials will work for the next 24 hours
-:::
 
 ### Workshop structure and plan
 
@@ -96,9 +86,9 @@ Terminology:
 * Image - the basic computer install from which an instance is constructed. The configuration of your instance at launch is a copy of the Amazon Machine Image (AMI)
 * [EC2](https://en.wikipedia.org/wiki/Elasticity_(cloud_computing)#:~:text=In%20cloud%20computing%2C%20elasticity%20is,demand%20as%20closely%20as%20possible%22.) - elastic compute cloud.
 
-:::info
+
 **Amazon's main compute rental service is called Elastic Compute Cloud (or EC2) and that's what we'll be showing you today.**
-:::
+
 
 
 ### EC2
@@ -123,9 +113,7 @@ Terminology:
 
 We will create a cloud computer - an "instance" - and then log in to it.
 
-:::success
 **Log in at**: https://cfde-training-workshop.signin.aws.amazon.com/console
-:::
 
 Use your registration e-mail (see bottom of this page if you forgot!) and password `CFDErocks!`
 
@@ -167,15 +155,13 @@ FastQC aims to provide a simple way to do some quality control checks on raw seq
 - The aim of this tool is to spot issues that originate from the sequencer or in the starting library material.
 - Output of fastqc is an HTML based permanent report
 
-:::spoiler
-
 FastQC functions include:
 
 - Import of Data from BAM, SAM or FastQ files (any variant)
 - Providing a quick overview to tell you in which areas of your data there may be problems
 - Export of results to an HTML based permanent report
 - Offline operation to allow automated generation of reports without running the interactive application
-:::
+
 
 
 ### Commands to run 
@@ -223,7 +209,7 @@ fastqc ERR458494.fastq.gz
 ls
 ```
 
-:::spoiler Learn more about the commands
+Learn more about the individual commands :
 
 ```apt-cache search [search term 1]```
 - search available software for installation
@@ -255,11 +241,6 @@ ls
 - Run FastQC on ERR458494.fastq.gz
 - ERR458494.fastq.gz - "Yeast" Sample
 
-
-
-:::
-
-:::spoiler More About FASTQC
 ***
 
 Analysis Modules Documentation: https://www.bioinformatics.babraham.ac.uk/projects/fastqc/Help/3%20Analysis%20Modules/
@@ -329,7 +310,6 @@ screen -r <screen_ID>
 
 ## Downloading data from AWS instance onto local computer
 
-:::spoiler WindowsOS
 ### WindowsOS
 
 #### MobaXterm installation
@@ -356,9 +336,7 @@ screen -r <screen_ID>
 8. Use the document icon to navigate to where you saved the private key (e.g., "amazon.pem") from AWS on your computer. It is likely on your Desktop or Downloads folder
 9. Click "OK"
 10. A terminal session should open up with a left-side panel showing the file system of our AWS instance! You can click on the FastQC html file and view in browser to open. There are also options in the panel to download files.
-:::
 
-:::spoiler MacOS/Linux
 
 #### MacOS
 
@@ -385,14 +363,13 @@ scp -i <your-.pem> ubuntu@???-??-??-???-??.us-west-1.compute.amazonaws.com:/home
 ```
 
 Don't forget to change the stuff after `ubuntu@` to match your instance!
-:::
+
 
 ## Shutting down instances
 
 When you shutdown your instance any data that is on a non-persistent disk goes away permanently. But you also stop being charged for any compute and data, too!
 
-:::info
-:bulb: **Stopping vs hibernation vs termination**
+**Stopping vs hibernation vs termination**
 
 - Stopping: 
     - saves data to EBS root volume 
@@ -410,7 +387,7 @@ When you shutdown your instance any data that is on a non-persistent disk goes a
     - EBS volume is detached 
     - data stored in EBS root volume is lost forever
     - instance cannot be relaunched
-:::
+
 
 
 
