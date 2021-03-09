@@ -13,10 +13,6 @@
 **Description:** This free 2 hour hands-on tutorial will introduce you to the package and environment manager, Conda. You'll learn how to set up conda environments and manage software installations. We'll discuss other applications, such as packaging software, running workflows, or creating binders all with conda!
 
 
-[toc]
-
-
-::: warning
 Links for Moderator to share:
 
 - workshop notes: https://hackmd.io/1ivIgqVYSCupC21MuAW9FA?view
@@ -26,16 +22,15 @@ Links for Moderator to share:
 - post-workshop survey:https://forms.gle/qKZj61wwZYx8fkQ27
 - CFDE training website: https://training.nih-cfde.org/en/latest/ 
 - workshop additional resources/FAQ: https://hackmd.io/RweX2WZ7RGGtfLfCDuEubQ
-:::
 
 
-:::success
+
 While we wait to get started --
 
-1. :pencil: Please fill out our pre-workshop survey if you have not already done so! Link here: https://forms.gle/XuFwaGDemWyCLUYh7
+- [ ] Please fill out our pre-workshop survey if you have not already done so! Link here: https://forms.gle/XuFwaGDemWyCLUYh7
 
-2. :computer: Open a web browser - e.g., Firefox, Chrome, or Safari. Open the binder by clicking this button: [![Binder](https://binder.pangeo.io/badge_logo.svg)](https://binder.pangeo.io/v2/gh/nih-cfde/training-rstudio-binder/conda-workshop-march2021?urlpath=rstudio). It may take a few minutes to load.
-:::
+- [ ] Open a web browser - e.g., Firefox, Chrome, or Safari. Open the binder by clicking this button: [![Binder](https://binder.pangeo.io/badge_logo.svg)](https://binder.pangeo.io/v2/gh/nih-cfde/training-rstudio-binder/conda-workshop-march2021?urlpath=rstudio). It may take a few minutes to load.
+
 
 ## Introductions
 
@@ -76,12 +71,11 @@ There are many actions you can perform on conda environments. We will cover a fe
 - [x] revert
 - [x] export
 
-::: info
-Goals for today:
+**Goals for today:**
 - learn about conda and how to use it
 - learn the basics of software installation, software dependencies, and isolation environments
 - learn about managing virtual environments
-:::
+
 
  ---
  
@@ -91,9 +85,8 @@ If not done already:
 - :computer: Open a web browser - e.g., Firefox, Chrome, or Safari.
 - Open the binder by clicking this button: [![Binder](https://binder.pangeo.io/badge_logo.svg)](https://binder.pangeo.io/v2/gh/nih-cfde/training-rstudio-binder/conda-workshop-march2021?urlpath=rstudio)
 
-:::success
 :heavy_check_mark: Did the binder load?  Put up a :hand: on Zoom if you see Rstudio in your web browser.
-:::
+
 
 ### Initialize conda
 
@@ -107,13 +100,13 @@ conda init
 conda config --set auto_activate_base false
 ```
 
-:::info
+
 If you have a WindowsOS, the copy/paste function may not work in the Terminal panel. 
 
 Instead, change the code language in the Source panel to `Shell`. Then, copy/paste code and run line by line from Source.
 
 ![](https://i.imgur.com/2jdCO82.png)
-:::
+
 
 We will shorten command prompt to `$`:
 ```bash=4
@@ -125,10 +118,10 @@ Re-start terminal for the changes to take effect (type `exit` and then open a ne
 conda activate base
 ```
 
-:::success
+
 :heavy_check_mark: Put up a :hand: on Zoom when you've got a new terminal window and see this at the prompt:
 ` (base) ~ $`
-:::
+
 
 ---
 
@@ -142,22 +135,22 @@ conda info # get channel URLs
 ```
 
 Channels exist in a hierarchial order. By default:
-:::info
-Channel priority > package version > package build number
-:::
+
+**Channel priority > package version > package build number**
+
 
 
 ![](https://i.imgur.com/GE8nY0a.png)
 Image credit: [Gergely Szerovay](https://www.freecodecamp.org/news/why-you-need-python-environments-and-how-to-manage-them-with-conda-85f155f4353c/)
 
-:::info
+Some key points:
+
 - conda-forge and bioconda are channels that contain commuity contributed software
 - Bioconda specializes in bioinformatics software (*supports only 64-bit Linux and Mac OS*)
 - conda-forge contains many dependency packages
 - In absence of other channels, conda [searches the default repository](https://docs.anaconda.com/anaconda/user-guide/tasks/using-repositories/) which consists of ten official repositories.
 - You can even install R packages with conda!
 - See [Resources](https://hackmd.io/1ivIgqVYSCupC21MuAW9FA?view#Resources) for links.
-:::
 
 
 We will update the channels to include bioconda since our demo includes downloading some bioinformatic tools. **The order of the channels matters !**
@@ -204,17 +197,16 @@ Check fastqc version:
 ```bash=15
 fastqc --version
 ```
-:::success
+
 :heavy_check_mark: Put up a :hand: on Zoom if your command prompt shows the name of the environment in parentheses: 
 `(fqc) ~ $`
-:::
 
-:::info
+
 To go back to `(base) ~ $` environment:
 ```
 conda deactivate
 ```
-:::
+
 
 ---
 
@@ -282,11 +274,11 @@ conda list  # check installed software
 ```
 ---
 
-:::success
+
 :writing_hand: Try Method 4 (below) on your own! 
 
 For this approach, we export a list of the exact software package versions installed in a given environment and use it to set up new environments. This set up method won't install the latest version of a given program, for example, but it will replicate the exact environment set up you exported from.
-:::
+
 
 #### Method 4: Install exact environment
 
@@ -323,11 +315,10 @@ or
 conda info --envs
 ```
 
-:::warning
 Generally, you want to avoid installing too many software packages in one environment. It takes longer for conda to resolve compatible software versions for an environment the more software you install.
 
 For this reason, in practice, people often manage software for their workflows with multiple conda environments.
-:::
+
 
 ---
 
@@ -344,7 +335,7 @@ Let's make sure the software was installed correctly:
 fastqc --help
 ```
 
-:::success
+
 Output should look like:
 ```
 FastQC - A high throughput sequence QC analysis tool
@@ -357,7 +348,7 @@ SYNOPSIS
            [-c contaminant file] seqfile1 .. seqfileN
 ...
 ```
-:::
+
 
 Download data
 
@@ -372,9 +363,9 @@ gunzip -c ERR458493.fastq.gz | wc -l
 
 <!-- 4375828 lines -->
 
-:::success
+
 :heavy_check_mark: How many lines are in this fastq file? (add number to Zoom chat)
-:::
+
 
 What does the fastq file look like?
 ```bash=3
@@ -386,9 +377,9 @@ Run FastQC!
 fastqc ERR458493.fastq.gz
 ```
 
-:::success
+
 :heavy_check_mark: Put up a :hand: on Zoom if you see an html file in the directory.
-:::
+
 
 ---
 
@@ -396,11 +387,12 @@ fastqc ERR458493.fastq.gz
 
 - **First**, install the `blast` software with version 2.9.0 using conda. 
 
-:::spoiler Hint! 
+**Hint!**
+
 :bulb: You can use one of these approaches to install `blast`:
    - install the software in an existing env using `conda install -y <name of the software>`
    - create a new env using `conda create -y --name <name of env> <software to install>`
-:::
+
 
 - **Second**, try this example BLAST analysis in the conda environment. In this example, we are comparing the sequence similarity of a mouse protein sequence to a reference zebra fish sequence - as you might imagine, they are not that similar! 
 But for today, this exercise will demonstrate running a quick analysis in a conda environment and bonus points if you find out how similar/dissimilar they are! (More details on BLAST and what each step is for [here](https://training.nih-cfde.org/en/latest/Bioinformatics-Skills/Command-Line-BLAST/BLAST4/)). 
@@ -432,9 +424,7 @@ Run each line of code below in the terminal:
 
 What does the output look like? 
 
-:::info
 Note that if you `conda deactivate`, you can still access the input/intermediate/output files from the BLAST analysis. They are not 'stuck' inside the conda environment!
-:::
 
 
 ---
@@ -457,9 +447,8 @@ conda install --revision 1
 
 Earlier, we installed an older version of trimmomatic (0.36). Try updating it to the most recent version and then revert back to the old version. 
 
-:::spoiler Hint!
-:bulb: You can do this exercise in any of the conda environments we created earlier with trimmomatic. You can update software with `conda update <software name>`
-:::
+**Hint!**
+  :bulb: You can do this exercise in any of the conda environments we created earlier with trimmomatic. You can update software with `conda  update <software name>`
 
 ---
 
@@ -475,12 +464,11 @@ To remove software:
 conda remove <software name>
 ```
 
-:::warning
 Be sure to save any work/notes you took in the binder to your computer. Any new files/changes are not available when the binder session is closed!
 
 For example, select a file, click "More", click "Export":
 ![](https://i.imgur.com/js8eX0l.png)
-:::
+
 
 
 ## What else can we use Conda for?
@@ -488,22 +476,22 @@ For example, select a file, click "More", click "Export":
 - **Reproducing analyses**
     - **Why**: removes the guesswork on what version of software to use or how to install it!
     
-    :::spoiler
-    For example, it's a lot easier to replicate a software environment from a publication or share software versions used in your own analysis using conda (particularly method 3 & 4 mentioned above ways to create conda environments from YAML or exact package list files).
-    :::
+    
+     For example, it's a lot easier to replicate a software environment from a publication or share software versions used in your own analysis using conda (particularly method 3 & 4 mentioned above ways to create conda environments from YAML or exact package list files).
+   
 
 - **Packaging software**
     - **Why**: to share your cool software with the world!
 
-    :::spoiler
+    
     The gist is that you write a recipe that has all the specs about your software that is submitted to a channel, e.g., conda-forge or bioconda. Once correctly formatted and tested (with continuous integration automation) so it works on different operating systems, it's added to the channel and the world can use and install your software with conda!
     - https://python-packaging-tutorial.readthedocs.io/en/latest/conda.html
-    :::
+ 
 
 - **Running parts of analysis workflows in their own environment**
     - **Why**: avoid software version conflicts, easier to keep track of software/versions used for a specific analysis, easier for others to reproduce
 
-    :::spoiler
+    
     This is a very helpful feature for workflows. For example, in [Snakemake](https://training.nih-cfde.org/en/latest/Bioinformatics-Skills/Snakemake/) workflows, you can specify that each step (called a "rule") is executed in an isolated conda environment by adding a `conda:` directive:
     
     ```python
@@ -518,23 +506,23 @@ For example, select a file, click "More", click "Export":
               fastqc {input} --outdir {params.outdir}
               """
     ```
-    :::
+
 
 - **Creating binders**
     - **Why**: teaching tool for software or analysis demos, share reproducible analysis
 
-    :::spoiler
+  
     Examples:
         
     - the Rstudio binder we're using today was created with https://binder.pangeo.io/
     - [metENP binder](https://github.com/metabolomicsworkbench/MetENP): tool for metabolite enrichment analysis and their associated enriched pathways
-    :::
+  
 
 ## Q&A
 
-:::success
+
 :pencil: Please fill out our post-workshop survey! We use the feedback to help improve our training materials and future workshops. Link here: https://forms.gle/qKZj61wwZYx8fkQ27
-:::
+
 
 Questions?
 
