@@ -5,3 +5,4 @@
      - [January 29, 2021](./A-Hands-On-Introduction-to-AWS:-January-29,-2021)
    - [Conda](./Conda-home)
      - [March 4, 2021](./A-Hands-On-Introduction-to-Conda:-March-4,-2021)
+- [CFDE Helpdesk](./CFDE-Helpdesk)
