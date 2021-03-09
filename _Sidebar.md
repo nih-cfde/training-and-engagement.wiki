@@ -2,5 +2,6 @@
 - Training Workshop Notes
    - [Amazon Web Services](./aws-home)
      - [February 25, 2021](./A-Hands-On-Introduction-to-AWS:-February-25,-2021)
+     - [January 29, 2021](./A-Hands-On-Introduction-to-AWS:-January-29,-2021)
    - [Conda](./Conda-home)
      - [March 4, 2021](./A-Hands-On-Introduction-to-Conda:-March-4,-2021)
