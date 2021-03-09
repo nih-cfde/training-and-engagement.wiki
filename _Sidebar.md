@@ -1,5 +1,5 @@
 - [Home](.)
-- [Training Workshop Notes](./CFDE-Training-Workshop-Notes)
+- Training Workshop Notes
    - [Amazon Web Services](./aws-home)
      - [February 25, 2021](./A-Hands-On-Introduction-to-AWS:-February-25,-2021)
    - [Conda](./Conda-home)
