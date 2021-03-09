@@ -1,0 +1,4 @@
+- [Home](.)
+- [Training Workshop Notes](./CFDE-Training-Workshop-Notes)
+   - [Amazon Web Services]
+   - [Conda]
