@@ -1,5 +1,7 @@
-Thursday , Feb 25th, from 11:00am - 1:00pm PST
+Thursday , Feb 25th, from 11:00am - 1:00pm PST 
+
 Instructors: Abhijna Parigi and Saranya Canchi
+
 Moderator: Marisa Lim
 
 Zoom: https://zoom.us/j/7575820324?pwd=d2UyMEhYZGNiV3kyUFpUL1EwQmthQT09
