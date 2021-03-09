@@ -2,3 +2,4 @@
 - [Training Workshop Notes](./CFDE-Training-Workshop-Notes)
    - [Amazon Web Services](./aws-home)
    - [Conda](./Conda-home)
+     - [March 4, 2021](./A-Hands-On-Introduction-to-Conda:-March-4,-2021)
