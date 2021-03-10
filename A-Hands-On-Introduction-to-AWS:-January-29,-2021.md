@@ -296,49 +296,6 @@ We'll send around this link via e-mail -- please do fill it out, thank you!
 
 ## Appendix 
 
-### Email addresses and passwords for AWS login
-
-User name |	Password
---| --
-jeffrey.perkel@nature.com |	CFDErocks!
-n3ma@health.ucsd.edu	| CFDErocks!
-mano@sdsc.edu	| CFDErocks!
-andy.teucher@gmail.com	| CFDErocks!
-alex.borowicz@stonybrook.edu |	CFDErocks!
-csiva@iastate.edu	| CFDErocks!
-alegigo@gmail.com	| CFDErocks!
-nparikh@it.ucla.edu	| CFDErocks!
-jmitola@berkeley.edu	| CFDErocks!
-rkbhan@ucdavis.edu	| CFDErocks!
-dkinser@ucsd.edu	| CFDErocks!
-darmawan.sutanto@ucop.edu	| CFDErocks!
-pjuarez@berkeley.edu	| CFDErocks!
-sbrooker@mednet.ucla.edu	| CFDErocks!
-plindenbaum@yahoo.fr	| CFDErocks!
-kfletcher@ucdavis.edu	| CFDErocks!
-ssagayaradj@ucdavis.edu	| CFDErocks!
-thavu@ucdavis.edu	| CFDErocks!
-cheehongsg@gmail.com	| CFDErocks!
-changzhi.wang@kaust.edu.sa	| CFDErocks!
-akulmehta@outlook.com	| CFDErocks!
-nalogan@ucdavis.edu	| CFDErocks!
-pyoung@ucdavis.edu	| CFDErocks!
-v.mikryukov@gmail.com	| CFDErocks!
-bdshaw@ucdavis.edu	| CFDErocks!
-sumanthkumar07@gmail.com	| CFDErocks!
-patrikd@gmail.com	| CFDErocks!
-pierre.poulain@u-paris.fr	| CFDErocks!
-clvang@ucdavis.edu	| CFDErocks!
-isabelaalvim3@gmail.com	| CFDErocks!
-Jose	| CFDErocks!
-saranya	| CFDErocks!
-marisa	| CFDErocks!
-Jeremy	| CFDErocks!
-user1	| CFDErocks!
-user2	| CFDErocks!
-user3	| CFDErocks!
-```
-
 ### Additional Resources
 
 - Understanding data transfer costs in AWS: https://github.com/open-guides/og-aws#aws-data-transfer-costs
