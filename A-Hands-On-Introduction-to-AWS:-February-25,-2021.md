@@ -421,46 +421,6 @@ We'll send around this link via e-mail -- please do fill it out, thank you!
 
 ## Appendix 
 
-### Email addresses and passwords for AWS login
-
-Visit: https://cfde-training-workshop.signin.aws.amazon.com/console and sign in with these user credentials.
-
-**Account ID: cfde-training-workshop**
-
-User name | Password
--- | --
-sateeshp@email.arizona.edu | CFDErocks!
-smklotz@ucdavis.edu | CFDErocks!
-cynthia.delossantos@ucop.edu | CFDErocks!
-marmigues@gmail.com | CFDErocks!
-dsbeatty@ucdavis.edu | CFDErocks!
-jul076@ucsd.edu | CFDErocks!
-vnadi@berkeley.edu | CFDErocks!
-vrowley@ucsd.edu | CFDErocks!
-alanvigueras@gmail.com | CFDErocks!
-franziska.greulich@tum.de | CFDErocks!
-smithng@chop.edu | CFDErocks!
-anisha.ashraf@ucop.edu | CFDErocks!
-mdandrad@ucsd.edu | CFDErocks!
-nsyulyuk@eng.ucsd.edu | CFDErocks!
-chengyu.deng@ucsf.edu | CFDErocks!
-ayamitjyoti12@gmail.com | CFDErocks!
-rachel_soemedi@brown.edu | CFDErocks!
-bspitzer@bwh.harvard.edu | CFDErocks!
-conorc@uci.edu | CFDErocks!
-cdcox1@gmail.com | CFDErocks!
-wangk408@gmail.com | CFDErocks!
-bpruess@uci.edu | CFDErocks!
-saranya | CFDErocks!
-abhijna | CFDErocks!
-marisa | CFDErocks!
-jeremy | CFDErocks!
-jose | CFDErocks!
-user1 | CFDErocks!
-user2 | CFDErocks!
-
-
-
 ### Additional Resources
 
 - Understanding data transfer costs in AWS: https://github.com/open-guides/og-aws#aws-data-transfer-costs
