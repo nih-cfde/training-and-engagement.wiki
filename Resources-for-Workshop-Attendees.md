@@ -13,22 +13,25 @@ Thank you for registering for a workshop with the [NIH CFDE](https://www.nih-cfd
 - We will use the raise hand ✋ Zoom reaction to indicate when you have completed steps during hands-on demos and exercises. In older versions of Zoom, the other reaction buttons disappear after a few seconds, making it hard for instructors to keep track of.
 - Please post your questions to the Zoom chat box. The moderator will relay questions to the speaker or answer in the chat. You can also unmute yourself on Zoom to ask questions at Q&A points in the workshop.
 
+**(add screenshot)**
+
+
 ## Breakout rooms
 - A breakout room will be available for additional help or for specific demos and exercises during the workshop.
 
 ## Suggestions for managing screen space
 
 
-(add screenshots here)
+**(add screenshots here)**
 
 
 ## Intro to Conda resources
 
 ### Using a binder
-[Binder](https://mybinder.readthedocs.io/en/latest/) is an online computing environment that we can share with remote users and customize with files and software. It's a great teaching tool! We are using it to standardize the computer operating system set up/versions for everyone at the workshop. At the workshop, there will be a "launch binder" button to click to open the binder. For the conda workshop, we've created an Rstudio environment. 
+[Binder](https://mybinder.readthedocs.io/en/latest/) is an online computing environment that we can share with remote users and customize with files and software. It's a great teaching tool! We are using it to standardize the computer operating system set up/versions for everyone at the workshop. At the workshop, there will be a "launch binder" button to click to open the binder. For the conda workshop, we've created an [Rstudio](https://rstudio.com/) environment. 
 
-(add screenshots here)
 
+**(add screenshots here)**
 
 
 
