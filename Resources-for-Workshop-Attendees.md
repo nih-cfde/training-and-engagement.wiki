@@ -25,7 +25,7 @@ Thank you for registering for a workshop with the [NIH CFDE](https://www.nih-cfd
 ## Intro to Conda resources
 
 ### Using a binder
-[Binder](https://mybinder.readthedocs.io/en/latest/) is an online computing environment that we can share with remote users and customize with files and software. They're a great teaching tool! At the workshop, there will be a "launch binder" button to click to open the binder. For the conda workshop, we've created an Rstudio environment. 
+[Binder](https://mybinder.readthedocs.io/en/latest/) is an online computing environment that we can share with remote users and customize with files and software. It's a great teaching tool! We are using it to standardize the computer operating system set up/versions for everyone at the workshop. At the workshop, there will be a "launch binder" button to click to open the binder. For the conda workshop, we've created an Rstudio environment. 
 
 (add screenshots here)
 
