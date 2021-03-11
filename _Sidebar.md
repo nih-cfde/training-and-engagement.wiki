@@ -1,4 +1,5 @@
 - [Home](.)
+- [Resources for Workshop Attendees](./Resources-for-Workshop-Attendees)
 - Training Workshop Notes
    - Amazon Web Services
      - [February 25, 2021](./A-Hands-On-Introduction-to-AWS:-February-25,-2021)
