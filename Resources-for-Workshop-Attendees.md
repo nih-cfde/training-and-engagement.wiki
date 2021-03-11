@@ -18,6 +18,7 @@ Thank you for registering for a workshop with the [NIH CFDE](https://www.nih-cfd
 
 ## Breakout rooms
 - A breakout room will be available for additional help or for specific demos and exercises during the workshop.
+- If you want help, please join the "help" breakout room, click on the "Breakout Room" icon on the bottom panel and then click the "Ask for Help" button. A helper will come to you.
 
 ## Suggestions for managing screen space
 
