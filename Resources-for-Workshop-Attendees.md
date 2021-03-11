@@ -9,8 +9,8 @@ Thank you for registering for a workshop with the [NIH CFDE](https://www.nih-cfd
     - Fast.com
     - https://www.speedtest.net/
 
-## Communication during workshops:
-- We will use the raise hand ✋ Zoom reaction to indicate when you have completed steps during hands-on demos and exercises. In older versions of Zoom, the other reaction buttons disappear after a few seconds, making it hard for instructors to keep track of.
+## Communication during workshops
+- We will use the raise hand ✋ Zoom reaction to indicate when you have completed steps during hands-on demos and exercises. In older versions of Zoom, the other reaction buttons disappear from the participants list after a few seconds, making it hard for instructors to keep track of.
 - Please post your questions to the Zoom chat box. The moderator will relay questions to the speaker or answer in the chat. You can also unmute yourself on Zoom to ask questions at Q&A points in the workshop.
 
 **(add screenshot)**
