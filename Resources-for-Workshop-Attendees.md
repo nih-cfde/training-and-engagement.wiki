@@ -13,7 +13,7 @@ Thank you for registering for a workshop with the [NIH CFDE](https://www.nih-cfd
 - We will use the raise hand ✋ Zoom reaction to indicate when you have completed steps during hands-on demos and exercises. In older versions of Zoom, the other reaction buttons disappear from the participants list after a few seconds, making it hard for instructors to keep track of.
 - Please post your questions to the Zoom chat box. The moderator will relay questions to the speaker or answer in the chat. You can also unmute yourself on Zoom to ask questions at Q&A points in the workshop.
 
-![](https://github.com/nih-cfde/training-and-engagement/blob/scanchi-workshp-resources/workshop-resources/images/workshop_communication.png){width:75%}
+![](https://github.com/nih-cfde/training-and-engagement/blob/scanchi-workshp-resources/workshop-resources/images/workshop_communication.png)
 
 
 ## Breakout rooms
