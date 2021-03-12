@@ -23,7 +23,7 @@ Thank you for registering for a workshop with the [NIH CFDE](https://www.nih-cfd
 ## Suggestions for managing screen space
 
 
-**(add screenshots here)**
+![](https://github.com/nih-cfde/training-and-engagement/blob/scanchi-workshp-resources/workshop-resources/images/conda_workshop_screen_resize.png)
 
 
 ## Intro to Conda resources
