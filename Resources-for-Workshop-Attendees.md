@@ -34,7 +34,7 @@ Thank you for registering for a workshop with the [NIH CFDE](https://www.nih-cfd
 ![image](https://user-images.githubusercontent.com/5659802/111504327-c59dbc80-8704-11eb-9f1e-755be9982b26.png)
 
 
-For the conda workshop, we've created an [Rstudio](https://rstudio.com/) environment. 
+For the conda workshop, we've created an [Rstudio](https://rstudio.com/) environment. We'll be using the command-line terminal panel to execute conda commands, the source panel to run code scripts, and the file panel to view files:
 
 
 ![](https://github.com/nih-cfde/training-and-engagement/blob/scanchi-workshp-resources/workshop-resources/images/conda_rstudio_pane_adjust.png)
