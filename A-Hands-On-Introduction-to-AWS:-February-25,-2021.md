@@ -6,7 +6,7 @@
 
 **Helpers:** Jose Sanchez, Jeremy Walter
 
-**Zoom:** https://zoom.us/j/7575820324?pwd=d2UyMEhYZGNiV3kyUFpUL1EwQmthQT09
+
 
  - [ ] Please fill out our [pre-workshop survey](https://forms.gle/TNhgV1KYCHgRKr1v6)!
 
