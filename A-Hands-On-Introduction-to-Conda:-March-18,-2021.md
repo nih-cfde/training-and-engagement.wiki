@@ -1,4 +1,4 @@
-# A Hands-On Introduction to Conda
+
 
 **When:** Thursday, March 18, from 10:00 am-12:00 pm PST
 
