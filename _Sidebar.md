@@ -7,4 +7,5 @@
      - [December 1, 2020](./A-Hands-On-Introduction-to-AWS:-December-1,-2020)
    - Conda
      - [March 4, 2021](./A-Hands-On-Introduction-to-Conda:-March-4,-2021)
+     - [March 18, 2021](./A-Hands-On-Introduction-to-Conda:-March-18,-2021)
 
