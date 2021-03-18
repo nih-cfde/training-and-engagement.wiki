@@ -4,7 +4,7 @@
 
 **Helpers:** Marisa Lim, Saranya Canchi, Jose Sanchez, Jeremy Walter
 
-**Zoom:** https://zoom.us/j/91756039379
+
 ## Description
 This 2 hour hands on tutorial will introduce you to creating a computer "in the cloud" and logging into it, via Amazon Web Services. We'll create a small general-purpose Linux computer connect to it, and run a small job, while discussing the concepts and technologies involved.
 
