@@ -6,7 +6,7 @@ Thank you for registering for a workshop with the [NIH CFDE](https://www.nih-cfd
     - Download the Zoom Client app: https://zoom.us/download#client_4meeting
 - Use a modern browser that is updated to the latest version (i.e., Chrome, Safari, and Firefox)
 - Test your internet speed. The minimum speeds needed are 4 Mbps (download) and 2 Mbps (upload). Be sure to test from the location where you will be logging in to the workshop. Here are two websites to test internet speed:
-    - Fast.com
+    - [Fast.com](https://fast.com/)
     - https://www.speedtest.net/
 
 ## Communication during workshops
