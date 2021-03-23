@@ -8,4 +8,4 @@
    - Conda
      - [March 4, 2021](./A-Hands-On-Introduction-to-Conda:-March-4,-2021)
      - [March 18, 2021](./A-Hands-On-Introduction-to-Conda:-March-18,-2021)
-
+- [Training Resources Toolkit](./Training-Resources-Toolkit)
