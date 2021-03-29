@@ -536,7 +536,7 @@ There are many actions you can perform with conda environments. Today we have me
 - Common conda commands:
     - [CFDE conda cheat sheets](https://training.nih-cfde.org/en/latest/Cheat-Sheets/conda_cheatsheet/)
     - [official conda cheat sheet](https://docs.conda.io/projects/conda/en/latest/user-guide/cheatsheet.html)
-- [Workshop additional resources/FAQ](https://hackmd.io/RweX2WZ7RGGtfLfCDuEubQ)
+- [Workshop additional resources/FAQ](./Conda-Workshop-Additional-Resources)
 - [CFDE events & workshops](https://www.nih-cfde.org/events/)
 - [DIB Lab video about conda](https://www.youtube.com/watch?v=Ef1QwhELuMs)
 
