@@ -11,19 +11,6 @@
 
 **Description:** This free 2 hour hands-on tutorial will introduce you to the package and environment manager, Conda. You'll learn how to set up conda environments and manage software installations. We'll discuss other applications, such as packaging software, running workflows, or creating binders all with conda!
 
-
-Links for Moderator to share:
-
-- workshop notes: https://hackmd.io/1ivIgqVYSCupC21MuAW9FA?view
-- pre-workshop survey: https://forms.gle/XuFwaGDemWyCLUYh7 
-- exercise 1: https://hackmd.io/1ivIgqVYSCupC21MuAW9FA?view#Exercise-1-
-- exercise 2: https://hackmd.io/1ivIgqVYSCupC21MuAW9FA?view#Exercise-2-
-- post-workshop survey:https://forms.gle/qKZj61wwZYx8fkQ27
-- CFDE training website: https://training.nih-cfde.org/en/latest/ 
-- workshop additional resources/FAQ: https://hackmd.io/RweX2WZ7RGGtfLfCDuEubQ
-
-
-
 While we wait to get started --
 
 - [ ] Please fill out our pre-workshop survey if you have not already done so! Link here: https://forms.gle/XuFwaGDemWyCLUYh7
