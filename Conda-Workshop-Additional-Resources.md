@@ -1,6 +1,3 @@
-
-
-
 ## Using the binder
 
 ### What happens if I get a 502, 503, or 504 error?
@@ -77,11 +74,9 @@ Whether you're installing conda on your own computer, a cloud instance, or high 
 6. Python version for root environment (2.x vs 3.x)
     - version 3.x is the default option since it is newer
     - choose 2.7 version if you have mostly 2.7 code or use packages that do not have a 3.x version (but keep in mind that python 2.x sunsetted - https://www.python.org/doc/sunset-python-2/)
-  
-
-:::info 
+ 
 We have a lesson on installing Miniconda on MacOS: [Click here for lesson](https://training.nih-cfde.org/en/latest/Bioinformatics-Skills/install_conda_tutorial/). You can also learn more from the conda user guide for installation guidelines: [Click here for user guide](https://docs.conda.io/projects/conda/en/latest/user-guide/install/index.html).
-:::
+
 
 ![](https://i.imgur.com/DuVrjaB.jpg)
 
@@ -109,9 +104,8 @@ conda config --set channel_priority false
 ```
 Doing so allows the package version to take precedence over channel priority followed by package build number. 
 
-:::info
-Package version > channel priority > package build number
-:::
+**Package version > channel priority > package build number**
+
 
 ## How do I recreate an environment with exactly the same versions of all software packages?
 
