@@ -1,6 +1,5 @@
 # Conda workshop additional resources/FAQ
 
-[toc]
 
 ## Using the binder
 
