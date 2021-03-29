@@ -1,4 +1,4 @@
-# Conda workshop additional resources/FAQ
+
 
 
 ## Using the binder
