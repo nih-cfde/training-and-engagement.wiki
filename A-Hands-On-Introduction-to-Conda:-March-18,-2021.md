@@ -543,15 +543,5 @@ There are many actions you can perform with conda environments. Today we have me
 
 
 
-Links for Moderator to share:
-
-- pre-workshop resources wiki: https://github.com/nih-cfde/training-and-engagement/wiki/Resources-for-Workshop-Attendees
-- workshop notes: https://hackmd.io/1ivIgqVYSCupC21MuAW9FA?view
-- pre-workshop survey: https://forms.gle/uyKyES7euDg7i1GZA
-- exercise 1: https://hackmd.io/1ivIgqVYSCupC21MuAW9FA?view#Exercise-1-
-- exercise 2: https://hackmd.io/1ivIgqVYSCupC21MuAW9FA?view#Exercise-2-
-- post-workshop survey: https://forms.gle/X238HaBbNRKATqDs8
-- CFDE training website: https://training.nih-cfde.org/en/latest/ 
-- workshop additional resources/FAQ: https://hackmd.io/RweX2WZ7RGGtfLfCDuEubQ
 
 
