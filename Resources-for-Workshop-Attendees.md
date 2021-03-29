@@ -1,5 +1,9 @@
 Thank you for registering for a workshop with the [NIH CFDE](https://www.nih-cfde.org/)! Please take a look at these resources before the workshop.
 
+## FAQs
+
+Frequently Asked Questions (FAQs) are posted on the Github [Discussions](https://github.com/nih-cfde/training-and-engagement/discussions) board. You're welcome to add your questions/comments to the board! You'll need to sign up for a [Github account](https://github.com/) to contribute.
+
 ## Installing Zoom
 
 - Download the Zoom Client app onto the computer you will use for the workshop. To avoid unnecessary complications, please ensure that your Zoom app is up-to-date with the current version (**5.5.2 or higher**).
