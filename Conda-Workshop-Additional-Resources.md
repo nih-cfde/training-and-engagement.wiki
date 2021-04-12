@@ -250,3 +250,18 @@ mamba env create -f environment.yml
 
 However, environments are still be activated using `conda activate`.
 
+## Conda & Snakemake
+
+Snakemake is a Python based workflow management system to create reproducible and scalable pipelines. One neat feature of Snakemake is it's integration with Conda. You can easily setup multiple Conda environments for each of the Snakemake files. Here are two examples of such combination:
+
+1. Isolated conda environments for each analysis step
+
+A good example of a reproducible workflow is by using a Snakemake file to document the different steps as rules along with creating isolated environments with the necessary software for those analysis steps. This is an example workflow for variant calling from downloading data files all the way through generating a `vcf` file with variants. Note the different environment files in `yml` format used for the different steps: 
+https://github.com/ngs-docs/2021-ggg-201b-lab-hw1/blob/main/Snakefile
+
+
+2. Benchmarking a software across different versions
+
+`sourmash` software package is used for identifying DNA sequence similarity between very large datasets along with k-mer based taxonomic exploration and classification. Here one of the developers of this software, uses a Snakemake file with rules for the benchmarking functions along with multiple environments in `yml` format for all the different versions of the `sourmash` software: https://github.com/luizirber/sourmash_resources
+
+
