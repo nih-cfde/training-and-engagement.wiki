@@ -25,8 +25,11 @@ Frequently Asked Questions (FAQs) are posted on the Github [Discussions](https:/
 - If you want help, please join the "help" breakout room, click on the "Breakout Room" icon on the bottom panel and then click the "Ask for Help" button. A helper will come to you.
 
 ## Suggestions for managing screen space
+
+### Intro to AWS
 ![](https://github.com/nih-cfde/training-and-engagement/blob/scanchi-workshp-resources/workshop-resources/images/Screen_Arrangement_AWS.png)
 
+### Intro to Conda
 ![](https://github.com/nih-cfde/training-and-engagement/blob/scanchi-workshp-resources/workshop-resources/images/conda_workshop_screen_resize.png)
 
 
