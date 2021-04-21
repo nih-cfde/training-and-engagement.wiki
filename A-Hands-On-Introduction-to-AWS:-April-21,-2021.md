@@ -1,4 +1,4 @@
-# Hands-on Intro to Amazon Web Services (workshop notes)
+
 
 Wednesday, April 21, from 10:00am - 12:00pm PST
 
