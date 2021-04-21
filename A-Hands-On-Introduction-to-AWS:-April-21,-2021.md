@@ -438,11 +438,11 @@ screen -r <screen_ID>
 
 ## Checklist of things you learned today!
 
-- [ ] A little bit about AWS and cloud computing
-- [ ] How to launch an instance 
-- [ ] How to connect to the instance
-- [ ] How to install and run a software program on the instance 
-- [ ] How to terminate your instance 
+- [x] A little bit about AWS and cloud computing
+- [x] How to launch an instance 
+- [x] How to connect to the instance
+- [x] How to install and run a software program on the instance 
+- [x] How to terminate your instance 
 
 
 ### Additional Resources
