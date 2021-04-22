@@ -1,6 +1,6 @@
 
 
-Wednesday, April 21, from 10:00am - 12:00pm PST
+Wednesday, April 22, from 10:00am - 12:00pm PST
 
 Instructors: Abhijna Parigi and Jose Sanchez
 
