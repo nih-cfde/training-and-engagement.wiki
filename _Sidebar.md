@@ -2,6 +2,7 @@
 - [Resources for Workshop Attendees](./Resources-for-Workshop-Attendees)
 - Training Workshop Notes
    - Amazon Web Services
+     - [April 22, 2021](./A-Hands-On-Introduction-to-AWS:-April-22,-2021)
      - [April 21, 2021](./A-Hands-On-Introduction-to-AWS:-April-21,-2021)
      - [February 25, 2021](./A-Hands-On-Introduction-to-AWS:-February-25,-2021)
      - [January 29, 2021](./A-Hands-On-Introduction-to-AWS:-January-29,-2021)
