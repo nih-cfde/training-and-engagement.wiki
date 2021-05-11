@@ -33,7 +33,7 @@ Frequently Asked Questions (FAQs) are posted on the Github [Discussions](https:/
 ![](https://github.com/nih-cfde/training-and-engagement/blob/scanchi-workshp-resources/workshop-resources/images/conda_workshop_screen_resize.png)
 
 
-## Intro to Conda resources
+## Intro to Conda and Snakemake workshop resources
 
 ### Using a binder
 [Binder](https://mybinder.readthedocs.io/en/latest/) is an online computing environment that we can share with remote users and customize with files and software. It's a great teaching tool! We are using it to standardize the computer operating system set up/versions for everyone at the workshop. On the workshop notes, there will be a "launch binder" button to click to open the binder. **It may take 3-5 minutes to launch:** 
