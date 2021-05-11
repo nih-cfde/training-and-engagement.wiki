@@ -46,10 +46,9 @@ For the conda workshop, we've created an [Rstudio](https://rstudio.com/) environ
 
 ![](https://github.com/nih-cfde/training-and-engagement/blob/scanchi-workshp-resources/workshop-resources/images/conda_rstudio_pane_adjust.png)
 
+Please note that after a binder is closed, any changes you made to files are **not** saved. Be sure to either copy/paste code or save files to your computer by exporting the files. For example, select a file, click "More", click "Export":
 
-
-
-
+<img src="https://i.imgur.com/js8eX0l.png" alt="export file" width="650" height="350">
 
 
 
