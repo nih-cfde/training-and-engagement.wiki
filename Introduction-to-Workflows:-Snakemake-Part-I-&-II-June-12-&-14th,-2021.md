@@ -3,6 +3,18 @@ Wed, May 12, 2021, from 09:00am - 11:00pm PDT
 Instructor: Dr. C Titus Brown
 Moderator: Jose Sanchez
 
+## Resource Links Discussed
+
+- Snakemake Wrappers:  https://snakemake-wrappers.readthedocs.io/en/stable/
+- Blog info on Snakemake Wrappers: https://bluegenes.github.io/On-Snakemake-and-Wrappers-for-workflows/
+
+- conda directive in snakemake: https://snakemake.readthedocs.io/en/stable/tutorial/additional_features.html#automatic-deployment-of-software-dependencies
+
+- An example of multiple conda env: multiple conda env: https://github.com/luizirber/sourmash_resources
+- Tessa’s blog on snakemake with slurm: https://bluegenes.github.io/hpc-snakemake-tips/
+- https://snakemake.github.io/snakemake-workflow-catalog/?usage=snakemake-workflows%2Fdna-seq-gatk-variant-calling
+
+
 
 
 ## Description
@@ -617,14 +629,3 @@ rule make_highdepth_vcf:
 # at end, run:
 ## samtools tview -p ecoli:4202391 SRR2584857.sorted.bam ecoli-rel606.fa
 ```
-## Resource Links Discussed
-
-- Snakemake Wrappers:  https://snakemake-wrappers.readthedocs.io/en/stable/
-- Blog info on Snakemake Wrappers: https://bluegenes.github.io/On-Snakemake-and-Wrappers-for-workflows/
-
-- conda directive in snakemake: https://snakemake.readthedocs.io/en/stable/tutorial/additional_features.html#automatic-deployment-of-software-dependencies
-
-- An example of multiple conda env: multiple conda env: https://github.com/luizirber/sourmash_resources
-- Tessa’s blog on snakemake with slurm: https://bluegenes.github.io/hpc-snakemake-tips/
-- https://snakemake.github.io/snakemake-workflow-catalog/?usage=snakemake-workflows%2Fdna-seq-gatk-variant-calling
-
