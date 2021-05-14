@@ -11,18 +11,7 @@ Learn to create reproducible and scalable data analyses using the Snakemake work
 
 This free two-part workshop series will cover the basics of Snakemake including setup, installation, building, and running an example workflow along with a discussion on advanced features such as customizing computational threads, use of config file, and use of arbitrary parameters.
 
-:::success
-While we wait to get started --
-
-1. :heavy_check_mark: Have you checked out the [pre-workshop resources page](https://github.com/nih-cfde/training-and-engagement/wiki/Resources-for-Workshop-Attendees)?
-
-
-2. :pencil: Please fill out our pre-workshop survey if you have not already done so! [Click the survey link here](https://docs.google.com/forms/d/e/1FAIpQLScjG68u7i49sAK_abB-pqs-afH2s3QFN7kEql3q7qPupFFHvw/formResponse)
-
-3. :computer: Open a web browser - e.g., Firefox, Chrome, or Safari. Open the binder by clicking this button: [![Binder](https://binder.pangeo.io/badge_logo.svg)](https://binder.pangeo.io/v2/gh/nih-cfde/training-snakemake-binder/rstudio-binder?urlpath=rstudio)
-
-:::
-
+:computer: Open a web browser - e.g., Firefox, Chrome, or Safari. Open the binder by clicking this button: [![Binder](https://binder.pangeo.io/badge_logo.svg)](https://binder.pangeo.io/v2/gh/nih-cfde/training-snakemake-binder/rstudio-binder?urlpath=rstudio)
 
 ## Hello!
 
@@ -372,14 +361,6 @@ You can run the above command to generate the DAG even without creating the actu
 Friday, May 14, 2021, from 09:00am - 11:00pm PDT
 Instructor: Dr. C Titus Brown
 Moderator: Jose Sanchez
-
-
-:::success
-Put up a :hand: when you have your binder open with your terminal window and shortened command prompt
-
-[![Binder](https://binder.pangeo.io/badge_logo.svg)](https://binder.pangeo.io/v2/gh/nih-cfde/training-snakemake-binder/rstudio-binder?urlpath=rstudio)
-:::
-
 
 ## Continue decorating the Snakefile
 
