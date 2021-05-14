@@ -3,7 +3,7 @@ Wed, May 12, 2021, from 09:00am - 11:00pm PDT
 Instructor: Dr. C Titus Brown
 Moderator: Jose Sanchez
 
-[toc]
+
 
 ## Description
 
