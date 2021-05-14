@@ -626,4 +626,5 @@ rule make_highdepth_vcf:
 
 - An example of multiple conda env: multiple conda env: https://github.com/luizirber/sourmash_resources
 - Tessa’s blog on snakemake with slurm: https://bluegenes.github.io/hpc-snakemake-tips/
+- https://snakemake.github.io/snakemake-workflow-catalog/?usage=snakemake-workflows%2Fdna-seq-gatk-variant-calling
 
