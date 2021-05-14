@@ -68,7 +68,7 @@ We're going to use the "raise hand" reaction in zoom to make sure people are on 
 - Let's look at the contents of the `environment.yml` file which specifies all the necessary dependencies installed in the binder. Use the point and click interface.
   
 
-:::info
+
 Note that the base conda environment in the binder is defined by the `environment.yml` specifications. On your local machine, you can create a separate conda environment on top of your base environment with the same specification:
 ```
 # create a virtual environment snaketest 
@@ -78,7 +78,7 @@ conda env create -n snaketest -f environment.yml
 conda activate snaketest
 ```
 
-:::
+
 
 - Check if the setup was successful:
 
@@ -116,10 +116,6 @@ snakemake -j 2 -p download_data
 In this case, the shell command downloads the raw read file from a public repository on osf.io. The `-p` means show the command that you're running. The `-j 2` tells snakemake to run up to two tasks at the same time - this will not become important until Friday, but we still have to give snakemake a number!
 
 Did it work? Let's `ls` to see what we downloaded, or look at the file tab in RStudio.
-
-:::success
-Put up a :hand: in zoom if see the downloaded data
-:::
 
 Next, let's run more rules sequentially:
 
@@ -201,10 +197,10 @@ Question: why don't these have inputs?
 
 ---
 ### Exercise 1
-:::spoiler **Add an input and output** to the `uncompress_genome` rule
+**Add an input and output** to the `uncompress_genome` rule
 
 Hint: The uncompress step is to get rid of the .gz extension. Your filename should look identical but without the `.gz` extension. 
-:::
+
 
 ---
 
