@@ -622,7 +622,7 @@ rule make_highdepth_vcf:
 - Snakemake Wrappers:  https://snakemake-wrappers.readthedocs.io/en/stable/
 - Blog info on Snakemake Wrappers: https://bluegenes.github.io/On-Snakemake-and-Wrappers-for-workflows/
 
-- conda directive in snakemake
+- conda directive in snakemake: https://snakemake.readthedocs.io/en/stable/tutorial/additional_features.html#automatic-deployment-of-software-dependencies
 
 - An example of multiple conda env: multiple conda env: https://github.com/luizirber/sourmash_resources
 
