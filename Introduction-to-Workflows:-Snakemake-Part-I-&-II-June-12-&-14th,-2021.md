@@ -617,6 +617,12 @@ rule make_highdepth_vcf:
 # at end, run:
 ## samtools tview -p ecoli:4202391 SRR2584857.sorted.bam ecoli-rel606.fa
 ```
+## Resource Links Discussed
 
+- Snakemake Wrappers:  https://snakemake-wrappers.readthedocs.io/en/stable/
+- Blog info on Snakemake Wrappers: https://bluegenes.github.io/On-Snakemake-and-Wrappers-for-workflows/
 
+- conda directive in snakemake
+
+- An example of multiple conda env: multiple conda env: https://github.com/luizirber/sourmash_resources
 
