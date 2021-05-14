@@ -625,4 +625,5 @@ rule make_highdepth_vcf:
 - conda directive in snakemake: https://snakemake.readthedocs.io/en/stable/tutorial/additional_features.html#automatic-deployment-of-software-dependencies
 
 - An example of multiple conda env: multiple conda env: https://github.com/luizirber/sourmash_resources
+- Tessa’s blog on snakemake with slurm: https://bluegenes.github.io/hpc-snakemake-tips/
 
