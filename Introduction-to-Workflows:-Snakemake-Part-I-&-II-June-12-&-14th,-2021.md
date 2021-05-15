@@ -538,7 +538,9 @@ rule first_rule_of_titus:
         # fill in the expected files from the 'data' list
         expand("{s}.sorted.bam.bai", s=data),
         expand("{s}.variants.vcf", s=data),
-        expand("{s}.variants.hidepth.vcf", s=data)rule download_data:
+        expand("{s}.variants.hidepth.vcf", s=data)
+
+rule download_data:
     output: "SRR2584857.fastq.gz"
     shell:
         "wget https://osf.io/4rdza/download -O {output}"
