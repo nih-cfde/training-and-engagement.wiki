@@ -323,7 +323,7 @@ rule make_vcf:
 
 Snakemake also enables creation of a DAG i.e. directed acyclic graph. You can read more about the syntax information on the [snakemake documentation](https://snakemake.readthedocs.io/en/stable/tutorial/basics.html#step-4-indexing-read-alignments-and-visualizing-the-dag-of-jobs).
 
-To generate a svg DAG file, we need `Graphviz`, a graph visualization software. Since the workshop binder is preloaded with conda, we can create a new conda environment with the required packages.
+To generate a png DAG file, we need `Graphviz`, a graph visualization software. Since the workshop binder is preloaded with conda, we can create a new conda environment with the required packages.
 
 
 If you are unfamiliar with conda or would like a refresher, see [click here for our materials on Conda](https://training.nih-cfde.org/en/latest/General-Tools/Introduction-to-Conda/).
@@ -358,7 +358,7 @@ You can now click on the `dag_map_reads.png` from the Files/Plots/Packages pane 
 
 
 
-You can run the above command to generate the DAG even without creating the actually input and output files from the rules. The difference between running the dag before and after running through all rules untill `map_reads` is distingusihed by solid vs dashed lines for the nodes which indicate that the output is up-to-date.
+You can run the above command to generate the DAG even without creating the actually input and output files from the rules. The difference between running the dag before and after running through all rules until `map_reads` is distinguished by solid vs dashed lines for the nodes which indicate that the output is up-to-date.
 
 
 
