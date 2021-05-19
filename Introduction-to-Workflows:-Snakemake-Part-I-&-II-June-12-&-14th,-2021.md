@@ -1,6 +1,9 @@
 ## Day 1
+
 Wed, May 12, 2021, from 09:00am - 11:00pm PDT
+
 Instructor: Dr. C Titus Brown
+
 Moderator: Jose Sanchez
 
 ## Resource Links Discussed
@@ -244,12 +247,13 @@ For a recap of what you learned today please watch the [14 min vidlet](https://t
 
 **For next session, we would like you to pre-watch [these two short (~16 min) vidlets](https://training.nih-cfde.org/en/latest/General-Tools/Snakemake/snakemake_4/)**.
 
-:::warning
+Warning!
+
 Be sure to save any work/notes you took in the binder to your computer. Any new files/changes are not available after the binder session is closed!
 
 For example, select a file, click "More", click "Export":
 ![](https://i.imgur.com/js8eX0l.png)
-:::
+
 
 See you on Friday!
 
@@ -321,11 +325,10 @@ Snakemake also enables creation of a DAG i.e. directed acyclic graph. You can re
 
 To generate a svg DAG file, we need `Graphviz`, a graph visualization software. Since the workshop binder is preloaded with conda, we can create a new conda environment with the required packages.
 
-:::warning
 
 If you are unfamiliar with conda or would like a refresher, see [click here for our materials on Conda](https://training.nih-cfde.org/en/latest/General-Tools/Introduction-to-Conda/).
 
-:::
+
 
 ```bash=
 # initialize and reset the bash with conda
@@ -353,11 +356,11 @@ snakemake -s day1_Snakefile.txt --dag SRR2584857.sam | dot -Tpng > dag_map_reads
 
 You can now click on the `dag_map_reads.png` from the Files/Plots/Packages pane to visualize the steps. The DAG contains a node for each job with the edges connecting them representing the dependencies.
 
-:::info
+
 
 You can run the above command to generate the DAG even without creating the actually input and output files from the rules. The difference between running the dag before and after running through all rules untill `map_reads` is distingusihed by solid vs dashed lines for the nodes which indicate that the output is up-to-date.
 
-:::
+
 
 ---
 ---
@@ -365,12 +368,14 @@ You can run the above command to generate the DAG even without creating the actu
 ## Day 2
 
 Friday, May 14, 2021, from 09:00am - 11:00pm PDT
+
 Instructor: Dr. C Titus Brown
+
 Moderator: Jose Sanchez
 
 ## Continue decorating the Snakefile
 
-:::warning
+
 Note that you can use the `day1_Snakefile.txt` for this session but would have to appropriately update the snakemake commands by adding 
 ```bash
 snakemake -s day1_Snakefile.txt <rule_name> -j 2
@@ -382,7 +387,7 @@ Perhaps simplest:
 ```bash=
 cp day1_Snakefile.txt Snakefile
 ```
-:::
+
 
 
 ### Getting set up for Day 2, a quickstart
@@ -397,14 +402,14 @@ and everything should be "green" with five jobs run.
 
 - Run the rules one at a time to figure out what the output files are. Check the file time stamps (`ls -lht`) to track more recent output files. The inputs are specified in the shell command section.
 
-:::info
+
 **Snakemake Dry Run**
 You can do a dry run (`--dry-run` or `-n`) of the rule with 
 
 `snakemake -n <rule name>` 
 
 to check how Snakemake is interpreting the rule input(s), output(s), and shell command(s), without actually running the command(s) or creating any output(s).
-:::
+
 
 - Let's discuss inputs and outputs for `rule map_reads`
     - What happens when you have more than one input?
@@ -448,8 +453,9 @@ snakemake -p SRR2584857.sam -j 2
 We'll work through `index_genome_samtools` and `samtools_import` rules together.
 
 ### Exercise 2
-:::spoiler **Add an input and output** to the `samtools_sort` rule
-:::
+
+**Add an input and output** to the `samtools_sort` rule
+
 
 ### Next, we'll finish off the Snakefile together!
 
