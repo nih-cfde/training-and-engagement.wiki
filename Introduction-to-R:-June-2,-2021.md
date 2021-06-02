@@ -334,7 +334,7 @@ We learned to subset entire columns. Using the `filter` function, we can subset 
 |>=| greater than or equal to the value|
 |<| less than the value|
 |<=| less than or equal to the value|
-| `|` | applies logical operator `OR` |
+| `\|` | applies logical operator `OR` |
 | `&` | applies logical operator `AND` |
 | `==` | equal to the value |
 | `%in%` | operator used to identify if the value belongs to a vector |
