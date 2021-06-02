@@ -15,5 +15,6 @@
      - [Conda Additional Resources](./Conda-Workshop-Additional-Resources)
   - HuBMAP Tools
      - [April 28, 2021](./Introduction-to-3D-Tissue-Mapping:-April-28,-2021)
-  - [Introduction to Workflows: Snakemake Part I & II](https://github.com/nih-cfde/training-and-engagement/wiki/Introduction-to-Workflows:-Snakemake-Part-I-&-II-May-12-&-14th,-2021)
+  - [Introduction to Workflows: Snakemake Part I & II](./Introduction-to-Workflows:-Snakemake-Part-I-&-II-May-12-&-14th,-2021)
+  - [Introduction to R](./Introduction-to-R:-June-2,-2021)
 - [Training Resources Toolkit](./Training-Resources-Toolkit)
