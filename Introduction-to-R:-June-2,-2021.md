@@ -724,16 +724,25 @@ Acknowledgements: This lesson was inspired by material from [2019 ANGUS Intro to
    - http://swcarpentry.github.io/r-novice-inflammation/
 
 
+## Workshop FAQs
 
+Q: I am receiving this error when I run the code `error: could not find function <name of the function>`
 
+A: This generally indicates that the package containing the function or command you are trying to use is not loaded into. You can fix this by running this code:
+`library(<name of the package>)` in the R Console.   
 
-Links for Moderator to share:
-- binder: https://binder.pangeo.io/v2/gh/nih-cfde/training-R-binder/rstudio-binder?urlpath=rstudio
-- hackmd workshop notes: https://hackmd.io/La_sJ1ghSQuh6LFNZSe1_Q?view
-- pre-survey: https://forms.gle/ceB2mfBykUsc7byQ8
-- post-survey: https://forms.gle/p12ndumycJfC97Xf9
-- RNA-Seq Concepts, Design, Workflows: https://www.nih-cfde.org/events/rnaseq-concepts-design-and-workflows-2/
-- RNA-Seq in the Cloud: https://www.nih-cfde.org/events/rnaseq-in-the-cloud-2021-06-21/
+Q: How is the `class()` function different from `typeof()`?
+
+A: `class()` in R informs you of the type of the data type in your dataset while `typeof()` determines the (R internal) type or storage mode of any object. You can find useful discussion on this [stack exchange thread](https://stats.stackexchange.com/questions/3212/mode-class-and-type-of-r-objects).
+
+Q: What is the advantage of using `<-` as an assignment operator, instead of `=`?
+
+A: It is a choice made by the creators of R about the different usage. But typically you use `<-` for assignment and `=` within functions for arguments.
+
+Q: Can you specify a column name to rename?
+
+A: You can use the column index to rename a specific column. For example `colnames(experiment_info_cleaned)[2] <- “yeast_strain”`
+
 
 
 
