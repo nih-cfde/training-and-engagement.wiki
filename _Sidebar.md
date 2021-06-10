@@ -18,3 +18,4 @@
   - [Introduction to Workflows: Snakemake Part I & II](./Introduction-to-Workflows:-Snakemake-Part-I-&-II-May-12-&-14th,-2021)
   - [Introduction to R](./Introduction-to-R:-June-2,-2021)
 - [Training Resources Toolkit](./Training-Resources-Toolkit)
+  - [Making an RStudio binder](./Making-an-RStudio-binder)
