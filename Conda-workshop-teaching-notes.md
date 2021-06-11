@@ -12,7 +12,7 @@ Approximate schedule
 
 Time | Duration | Section
 --- | --- | ---
-10-10:20 | 20 mins | Set up/Introductions
+10:00-10:20 | 20 mins | Set up/Introductions
 10:20-10:40 | 20 mins | Initializing Conda/Conda channels
 10:40-11:00 | 20 mins | Install software with Conda
 11:00-11:20 | 20 mins | Running FastQC
