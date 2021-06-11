@@ -1,0 +1,37 @@
+## Before workshop
+- Prepare workshop binder with example code script; test that all commands run smoothly!
+- Prepare workshop notes in a shareable document (i.e., hackMD)
+- Prepare pre- and post-workshop surveys. Send pre-workshop survey with confirmation email at least 1 day before the workshop
+- For online teaching, practice screen set up when sharing screen - make sure you can find the Zoom chat, teaching team communications (i.e., slack), and Zoom participants list (to keep an eye on raised hands), in addition to the windows you're sharing.
+- Determine team roles: if co-teaching, when do you switch? (we write "Instructor Switch!" in the notes for reminders) who is the moderator? who are the helpers?
+- Make sure the moderator has the links to share and knows when to share them throughout the workshop
+
+## During workshop 
+
+Approximate schedule
+
+Time | Duration | Section
+--- | --- | ---
+10-10:20 | 20 mins | Set up/Introductions
+10:20-10:40 | 20 mins | Initializing Conda/Conda channels
+10:40-11:00 | 20 mins | Install software with Conda
+11:00-11:20 | 20 mins | Running FastQC
+11:20-11:40 | 20 mins | Exercises 
+11:40-11:45 | 5 mins | What else can we use Conda for?
+11:45-12:00 | 15 mins | Wrap up and Q&A
+      
+- If you're teaching, make sure you can *see* chat/slack notifications but that they are on silent mode.
+- Be sure to share the post-workshop survey link *before* the end of the workshop!
+
+**Some common confusions:**
+- **Why are we using RStudio to teach Conda?**
+   - We tell participants that in practice, they will likely use Conda in a terminal interface rather than RStudio, but for teaching purposes, RStudio is very helpful. We use RStudio because the binder version conveniently has a terminal interface where we can do bash scripting, and also has panels that show the workshop command script, file directory, and output plots, all in one window. Screen real estate is limited, especially when teaching virtually, so we try to limit the number of windows participants need to have open. Remember that they will also need to switch between looking at their binders and the Zoom window to follow along. 
+- **Why are we using a binder and not our local computers?**
+   - In a virtual 2-hour workshop, it is much harder to troubleshoot individual installation/set up problems. The binder provides a standardized computing environment that will 1) be the same for all participants and instructors, 2) launch from modern web browsers (i.e., Chrome, Firefox, Safari), and 3) launch regardless of participant's local computer operating system (i.e., Windows, Mac, Linux).
+- **I made an environment, but the software command is not found. What's wrong?**
+   - Remind participants that after they've created an environment, they still need to activate it!
+
+## After workshop
+- Collect questions from the Zoom chat and add them to a FAQ document to share with participants
+- Send an email with the post-workshop survey and additional helpful links to participants
+- Summarize with your team what worked and what could be improved for the next time this workshop material is taught
