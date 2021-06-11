@@ -13,6 +13,7 @@
      - [March 18, 2021](./A-Hands-On-Introduction-to-Conda:-March-18,-2021)
      - [March 4, 2021](./A-Hands-On-Introduction-to-Conda:-March-4,-2021)
      - [Conda Additional Resources](./Conda-Workshop-Additional-Resources)
+     - [Conda workshop teaching notes](./Conda-workshop-teaching-notes)
   - HuBMAP Tools
      - [April 28, 2021](./Introduction-to-3D-Tissue-Mapping:-April-28,-2021)
   - [Introduction to Workflows: Snakemake Part I & II](./Introduction-to-Workflows:-Snakemake-Part-I-&-II-May-12-&-14th,-2021)
