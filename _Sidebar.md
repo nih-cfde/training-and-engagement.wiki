@@ -20,3 +20,5 @@
   - [Introduction to R](./Introduction-to-R:-June-2,-2021)
 - [Training Resources Toolkit](./Training-Resources-Toolkit)
   - [Making an RStudio binder](./Making-an-RStudio-binder)
+  - [IAM account for AWS](./IAM-account-for-AWS)
+
