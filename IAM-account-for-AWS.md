@@ -1,6 +1,7 @@
 In this tutorial, you will learn how to set up an IAM account in AWS and add workshop participants to temporary access groups.
 
 Pre-requisites: AWS account
+
 Contact: Abhijna Parigi 
 
 ## Step 1: Creating an account alias
