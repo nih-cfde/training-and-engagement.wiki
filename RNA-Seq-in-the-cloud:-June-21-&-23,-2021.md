@@ -1016,3 +1016,8 @@ conda env create -f rnaseq-env.yml
 conda activate rnaseq-qc-map
 ```
 - And that's it! If it all installed correctly, you now have an environment with exactly the same tools you had today. 
+
+---
+# Day 2
+
+For Day 2 refer to the `rnaseq-workflow.html` for the final version and the `rnaseq-workflow.Rmd` for running the code inline. Both the files are accessible from within the binder upon launch. 
