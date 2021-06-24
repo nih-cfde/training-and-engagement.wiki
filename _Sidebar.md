@@ -19,6 +19,7 @@
   - [Introduction to Workflows: Snakemake Part I & II](./Introduction-to-Workflows:-Snakemake-Part-I-&-II-May-12-&-14th,-2021)
   - [Introduction to R](./Introduction-to-R:-June-2,-2021)
 - [Training Resources Toolkit](./Training-Resources-Toolkit)
+  - [Creating teaching videos](./Creating-teaching-videos)
   - [Making an RStudio binder](./Making-an-RStudio-binder)
   - [IAM account for AWS](./IAM-account-for-AWS)
 
