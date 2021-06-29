@@ -28,7 +28,7 @@ I'm Abhijna Parigi and I'm joined today by Marisa Lim. We are both part of the t
 
 Put up a :heavy_check_mark: for yes and a :negative_squared_cross_mark: for no!
 
-You can contact us at aaparigi@ucdavis.edu and ronsanchez@ucdavis.edu.
+You can contact us at aaparigi@ucdavis.edu and mcwlim@ucdavis.edu.
 
 We have the following goals for this workshop:
 
