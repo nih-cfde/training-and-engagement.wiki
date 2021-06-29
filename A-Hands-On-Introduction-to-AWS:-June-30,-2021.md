@@ -288,6 +288,7 @@ Video Walkthrough:
 
 <details> 
 <summary>WindowsOS</summary>
+
 ### WindowsOS
 
 #### MobaXterm installation
@@ -380,8 +381,10 @@ Bonus points: Your added volume will persist after you have terminated your inst
 
 <details>
 <summary>Hint</summary>
+
 - Go to Amazon Market place and search for the "Ubuntu 20.04 LTS - Focal". Should be the first result.
 - Look in tab 4 called "Add Storage" to add additional storage volumes.
+
 </details>
 
 ## Bonus Module (time permitted)
