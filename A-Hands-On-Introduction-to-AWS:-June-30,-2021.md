@@ -138,15 +138,16 @@ Checklist for hands-on walk-through
 - [ ] Edit security groups
 - [ ] Launch
 
-[Link to tutorial](https://training.nih-cfde.org/en/latest/Bioinformatics-Skills/Introduction_to_Amazon_Web_Services/introtoaws3/)
+[Link to tutorial](https://training.nih-cfde.org/en/latest/Cloud-Platforms/Introduction_to_Amazon_Web_Services/introtoaws3.html)
+
 
 ### Connecting to instances
 
-- [ ] [Connect to the instance via the web browser](https://training.nih-cfde.org/en/latest/Bioinformatics-Skills/Introduction_to_Amazon_Web_Services/introtoaws4/)
+- [ ] [Connect to the instance via the web browser](https://training.nih-cfde.org/en/latest/Cloud-Platforms/Introduction_to_Amazon_Web_Services/introtoaws4.html)
 
 Other ways to connect to the instance:
 
-We have tutorials on connecting to an instance for **Windows** Users using MobaXterm and for **Mac Users** using MacOS Terminal. Please visit our ["Connect to an Instance"](https://training.nih-cfde.org/en/latest/Bioinformatics-Skills/Introduction_to_Amazon_Web_Services/introtoaws4/) webpage and select your OS using the tabs on the top of the page.
+We have tutorials on connecting to an instance for **Windows** Users using MobaXterm and for **Mac Users** using MacOS Terminal. Please visit our ["Connect to an Instance"](https://training.nih-cfde.org/en/latest/Cloud-Platforms/Introduction_to_Amazon_Web_Services/introtoaws4.html) webpage and select your OS using the tabs on the top of the page.
 
 
 ## Installing programs and running them in the cloud
@@ -308,7 +309,7 @@ Video Walkthrough:
 
 2. In MobaXterm, click on "Session"
 3. Click on "SSH"
-4. Enter the Public DNS as the "Remote host"
+4. Enter the Public DNS as the "Remote host" (the part that looks like ec2-[..].us-west-1.compute.amazonaws.com)
 5. Check box next to "Specify username" and enter "ubuntu" as the username
 6. Click the "Advanced SSH settings" tab
 7. Check box by "Use private key"
@@ -435,6 +436,7 @@ screen -r <screen_ID>
 
 7) Repeat step 4 to detach
 
+[Link to lesson](https://training.nih-cfde.org/en/latest/Cloud-Platforms/Introduction_to_Amazon_Web_Services/introtoaws5_Screen.html)
 
 
 ## Checklist of things you learned today!
