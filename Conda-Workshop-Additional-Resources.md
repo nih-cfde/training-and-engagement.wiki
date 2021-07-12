@@ -248,11 +248,11 @@ If using `mamba`, the commands usually replace `conda` with `mamba`, for example
 mamba env create -f environment.yml
 ```
 
-However, environments are still be activated using `conda activate`.
+However, environments are still activated using `conda activate`.
 
 ## Conda & Snakemake
 
-Snakemake is a Python based workflow management system to create reproducible and scalable pipelines. One neat feature of Snakemake is it's integration with Conda. You can easily setup multiple Conda environments for each of the Snakemake files. Here are two examples of such combination:
+Snakemake is a Python based workflow management system to create reproducible and scalable pipelines. One neat feature of Snakemake is its integration with Conda. You can easily set-up multiple Conda environments for each of the Snakemake files. Here are two examples of such combination:
 
 1. Isolated conda environments for each analysis step
 
