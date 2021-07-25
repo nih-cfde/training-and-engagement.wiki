@@ -18,8 +18,9 @@
      - [Conda workshop teaching notes](./Conda-workshop-teaching-notes)
   - HuBMAP Tools
      - [April 28, 2021](./Introduction-to-3D-Tissue-Mapping:-April-28,-2021)
+  - Introduction to R
+     - [June 2, 2021](./Introduction-to-R:-June-2,-2021)
   - [Introduction to Workflows: Snakemake Part I & II](./Introduction-to-Workflows:-Snakemake-Part-I-&-II-May-12-&-14th,-2021)
-  - [Introduction to R](./Introduction-to-R:-June-2,-2021)
   - [RNA-Seq in the Cloud](./RNA-Seq-in-the-cloud:-June-21-&-23,-2021)
 - [Training Resources Toolkit](./Training-Resources-Toolkit)
   - [Creating teaching videos](./Creating-teaching-videos)
