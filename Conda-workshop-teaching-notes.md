@@ -1,14 +1,16 @@
 ## Before workshop
 - Prepare workshop binder with example code script; test that all commands run smoothly!
-- Prepare workshop notes in a shareable document (i.e., hackMD)
+- Prepare workshop notes in a shareable document (i.e., hackMD). Alternatively, teach from a GitHub wiki page (but it's not as easy to share links to specific sections, and lacks some of the nice aesthetic formatting that hackMD allows)
 - Prepare pre- and post-workshop surveys. Send pre-workshop survey with confirmation email at least 1 day before the workshop
 - For online teaching, practice screen set up when sharing screen - make sure you can find the Zoom chat, teaching team communications (i.e., slack), and Zoom participants list (to keep an eye on raised hands), in addition to the windows you're sharing.
-- Determine team roles: if co-teaching, when do you switch? (we write "Instructor Switch!" in the notes for reminders) who is the moderator? who are the helpers?
+- Determine team roles, i.e., Who is leading? If co-teaching, when do you switch? (we write "Instructor Switch!" in the notes for reminders) Who is the moderator? Who are the helpers?
 - Make sure the moderator has the links to share and knows when to share them throughout the workshop
 
 ## During workshop 
 
 Approximate schedule
+
+*These times are designed for a 2-hour workshop, 10am-noon*
 
 Time | Duration | Section
 --- | --- | ---
@@ -21,6 +23,7 @@ Time | Duration | Section
 11:45-12:00 | 15 mins | Wrap up and Q&A
       
 - If you're teaching, make sure you can *see* chat/slack notifications but that they are on silent mode.
+- Have a back up plan if your binder times out (i.e., allow for time to relaunch, or have someone else from the training team prepared to share their screen)
 - Be sure to share the post-workshop survey link *before* the end of the workshop!
 
 **Some common confusions:**
@@ -32,6 +35,6 @@ Time | Duration | Section
    - Remind participants that after they've created an environment, they still need to activate it!
 
 ## After workshop
-- Collect questions from the Zoom chat and add them to a FAQ document to share with participants
-- Send an email with the post-workshop survey and additional helpful links to participants
+- Collect questions from the Zoom chat and add them to a FAQ document to share with participants. We also post workshop notes to this wiki page, as it is easier to find long-term.
+- Send an email with the post-workshop survey and any additional helpful links to participants
 - Summarize with your team what worked and what could be improved for the next time this workshop material is taught
