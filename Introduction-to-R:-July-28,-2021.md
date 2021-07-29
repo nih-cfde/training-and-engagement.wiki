@@ -1,7 +1,9 @@
 # Introduction to R
 
 Wednesday July 28, 2021 10am-noon PDT/ 1-3pm EDT
+
 Co-Instructors: Abhijna Parigi, Marisa Lim
+
 Moderator: Saranya Canchi
 
 Description:
