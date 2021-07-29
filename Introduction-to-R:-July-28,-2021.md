@@ -8,8 +8,6 @@ Description:
 
 > This free two hour workshop will provide an overview of the basics of R programming language along with RStudio which is a user-friendly environment for working with R. You will be introduced to the syntax, variables, functions, packages along with the various data structures in R. You will also learn basics of data wrangling from reading data from files, subsetting, merging and exporting data out of the R environment.
 
-[toc]
-
 
 While we wait to get started --
 
@@ -19,7 +17,7 @@ While we wait to get started --
 2. :pencil: Please fill out our pre-workshop survey if you have not already done so! [Click the survey link here](https://forms.gle/Q7weLQJaMNVjAHoq8)
 
 3. :computer: Open a web browser - e.g., Firefox, Chrome, or Safari. Open the binder by clicking this button: [![Binder](https://binder.pangeo.io/badge_logo.svg)](https://binder.pangeo.io/v2/gh/nih-cfde/training-R-binder/rstudio-binder?urlpath=rstudio)
-:::
+
 
 ## Introduction
 
@@ -79,8 +77,8 @@ So there are 48 biological replicates and 7 technical replicates, with a total o
 ### Loading packages
 
 Let's start by loading the packages we will be using!
-:::warning 
-:notebook: **Please note!** 
+
+**Please note!** 
 
 The Rstudio binder comes pre-loaded with R and the R packages we're using in today's workshop. On your local computer, you need to install [R](https://cran.r-project.org/), [Rstudio](https://www.rstudio.com/products/rstudio/download/#download), and the R packages before using them. Here's the code to install R packages:
 
@@ -97,17 +95,13 @@ All of these packages belong to a giant package called [`tidyverse`](https://www
 # install.packages('tidyverse')
 ```
 We are **not** doing this today because tidyverse makes the RStudio binder very slow.
-:::
 
 
-
-:::info
 **Some Useful Info** :desert_island: 
 - Nucleic Acid Conc. = RNA concentration in the sample in units of nanogram per microliter (ng/ul)
 - 260/280 = ratio measured with a spectrophotometer (i.e., Nanodrop) to assess RNA sample purity. For RNA, the ratio should be ~2.0
 - Total RNA = total RNA molecular weight in the sample in units of microgram (ugm)
 - [General information about RNA quality for RNA-Seq](https://www.huck.psu.edu/core-facilities/genomics-core-facility/sample-recommendations/rna-seq-sample-guidelines)
-:::
 
 
 
@@ -234,26 +228,24 @@ experiment_info_cleaned <- select(experiment_info,
 dim(experiment_info_cleaned)
 ```
 
-:::info
 
 You can also use `select` to specify the columns you don't want. This can be done with the `-` notation.
 ```r
 # Remove two columns: A260 and A280
 select(experiment_info, -A260, -A280)
 ```
-:::
 
 ### Exercise 1
 
 Select the columns Sample, Yeast Strain, A260 and A280 and assign them to a new object called "experiment_data".
 
-:::spoiler Solution
+Solution
 ```r
 experiment_data <-  select(experiment_info_cleaned, Sample, `Yeast Strain`, A260, A280)
 # Check the data
 head(experiment_data)
 ```
-:::
+
 
 ---
 
@@ -320,7 +312,7 @@ experiment_info_wt <- experiment_info_cleaned %>%
 
 Create a new data table called `exp_info_wrangled` and only keep the samples that have 260/280 ratio values < 2.15. Add a new column called `total_RNA_in_nano_grams` that has total RNA in nano grams. Include the columns `sample`, `yeast strain` and `260/280` and `Total_RNA_in_nano_grams`
 
-:::spoiler Solution
+Solution
 
 ```r
 # create data object
@@ -332,7 +324,7 @@ exp_info_wrangled<- experiment_info_cleaned %>%
 # check the data
 head(exp_info_wrangled)
 ```
-:::
+
 
 ---
 
@@ -362,7 +354,7 @@ ggplot(data=experiment_info_cleaned,
        mapping=aes(x=Total_RNA, y=Nucleic_Acid_Conc.)) 
 ```
 
-:::info
+
 RStudio has some really helpful features for finding help docs, and for autofilling. Use the `tab` key to autofill variable or R package function names for example. Find help docs about functions or R packages with the `?` key:
 
 ```
@@ -372,7 +364,7 @@ RStudio has some really helpful features for finding help docs, and for autofill
 # help docs for ggplot2 R package
 ? ggplot2
 ```
-:::
+
 
 Let's make a scatter plot by adding `geom_point()` with a `+` to the `ggplot()` function:
 
@@ -436,16 +428,16 @@ ggplot(data=experiment_info_cleaned,
 ### Exercise 3
 
 - What happens if you reverse the order of the `geom_point()` and `geom_boxplot()` functions for the boxplot code above?
-    :::spoiler Solutions
+    Solutions
     Above, the points are plotted first, then the boxplot. If we reverse the order, the points will be plotted on top of the boxplot.
-    :::
+    
 
 ### Exercise 4 
 
 - What happens if you use [`geom_jitter()`](https://ggplot2.tidyverse.org/reference/geom_jitter.html) instead of `geom_point()`?
-    :::spoiler Solutions
+    Solutions
     `geom_jitter()` 'jitters' or spreads the points out so they are not overlapping as much.
-    :::
+    
 
 ### More modifications and plot types!
 
@@ -468,7 +460,7 @@ ggplot(data=experiment_info_cleaned,
 - Try making 2 plots of the `A260_280` ratio values: 1) a histogram with `geom_histogram()` and 2) a density plot with `geom_density()`. 
 - Hint: a histogram plots counts on the y-axis so you only need to specify the x-axis variable in the `ggplot()` function.
 - Bonus: how would you make 1 plot with a histogram for each strain?
-    :::spoiler Solutions
+   Solutions
     Here is the basic histogram code - you may need to modify the bin size:
     ```r
     ggplot(data=experiment_info_cleaned, 
@@ -537,7 +529,6 @@ ggplot(data=experiment_info_cleaned,
     
     <img src=https://i.imgur.com/Tdase7Y.png height=300 width=300>
 
-    :::
 
 Hopefully this exercise demonstrates how flexible ggplot is! 
 
@@ -607,10 +598,7 @@ For example, select a file, click "More", click "Export":
 
 ## Wrap up
 
-
-:::success
 :pencil: Please fill out our post-workshop survey! We use the feedback to help improve our training materials and future workshops. [Click here for survey!](https://forms.gle/p12ndumycJfC97Xf9)
-:::
 
 
 Questions?
@@ -630,15 +618,12 @@ Acknowledgements: This lesson was inspired by material from [2019 ANGUS Intro to
    - http://swcarpentry.github.io/r-novice-inflammation/
 
 
-
-
-:::warning
 Links for Moderator to share:
 - binder: https://binder.pangeo.io/v2/gh/nih-cfde/training-R-binder/rstudio-binder?urlpath=rstudio
 - hackmd workshop notes: https://hackmd.io/La_sJ1ghSQuh6LFNZSe1_Q?view
 - pre-survey: https://forms.gle/ceB2mfBykUsc7byQ8
 - post-survey: https://forms.gle/p12ndumycJfC97Xf9
-:::
+
 
 
 ### Schedule
