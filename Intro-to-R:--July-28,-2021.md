@@ -11,8 +11,6 @@ Description:
 [toc]
 
 
-
-:::success
 While we wait to get started --
 
 1. :heavy_check_mark: Have you checked out the [pre-workshop resources page](https://github.com/nih-cfde/training-and-engagement/wiki/Resources-for-Workshop-Attendees)?
@@ -26,12 +24,6 @@ While we wait to get started --
 ## Introduction
 
 We are part of the training and engagement team for the [NIH Common Fund Data Ecosystem](https://nih-cfde.org/), a project supported by the NIH to increase data reuse and cloud computing for biomedical research.
-
-:::success 
-**Have you heard of the NIH Common Fund Data Ecosystem?**
-
-Put up a :heavy_check_mark: for yes and a :negative_squared_cross_mark: for no!
-:::
 
 You can contact us at training@cfde.atlassian.net
 
