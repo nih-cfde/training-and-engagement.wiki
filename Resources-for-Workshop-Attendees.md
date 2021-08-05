@@ -38,7 +38,7 @@ Frequently Asked Questions (FAQs) are posted on the Github [Discussions](https:/
 ### Using a binder
 [Binder](https://mybinder.readthedocs.io/en/latest/) is an online computing environment that we can share with remote users and customize with files and software. It's a great teaching tool! We are using it to standardize the computer operating system set up/versions for everyone at the workshop. On the workshop notes, there will be a "launch binder" button to click to open the binder. **It may take 3-5 minutes to launch:** 
 
-![image](https://user-images.githubusercontent.com/5659802/111504327-c59dbc80-8704-11eb-9f1e-755be9982b26.png)
+![image](https://github.com/nih-cfde/training-and-engagement/blob/scanchi-workshp-resources/workshop-resources/images/launch_binder_button.png)
 
 
 For the conda workshop, we've created an [Rstudio](https://rstudio.com/) environment. We'll be using the command-line terminal panel to execute conda commands, the source panel to run code scripts, and the file panel to view files:
@@ -48,7 +48,6 @@ For the conda workshop, we've created an [Rstudio](https://rstudio.com/) environ
 
 Please note that after a binder is closed, any changes you made to files are **not** saved. Be sure to either copy/paste code or save files to your computer by exporting the files. For example, select a file, click "More", click "Export":
 
-<img src="https://i.imgur.com/js8eX0l.png" alt="export file" width="650" height="350">
-
+![](https://github.com/nih-cfde/training-and-engagement/blob/scanchi-workshp-resources/workshop-resources/images/export_binder_files.png)
 
 
