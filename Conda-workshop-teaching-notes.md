@@ -1,5 +1,5 @@
 ## Before workshop
-- Prepare workshop binder with example code script; test that all commands run smoothly!
+- Prepare workshop binder with example code script; test that all commands run smoothly! The binder for this workshop lives [here](https://github.com/nih-cfde/training-rstudio-binder/tree/conda-workshop-march2021).
 - Prepare workshop notes in a shareable document (i.e., hackMD). Alternatively, teach from a GitHub wiki page (but it's not as easy to share links to specific sections, and lacks some of the nice aesthetic formatting that hackMD allows)
 - Prepare pre- and post-workshop surveys. Send pre-workshop survey with confirmation email at least 1 day before the workshop
 - For online teaching, practice screen set up when sharing screen - make sure you can find the Zoom chat, teaching team communications (i.e., slack), and Zoom participants list (to keep an eye on raised hands), in addition to the windows you're sharing.
