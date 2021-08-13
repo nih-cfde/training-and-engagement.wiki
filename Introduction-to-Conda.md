@@ -5,6 +5,7 @@
 - [March 18, 2021](./A-Hands-On-Introduction-to-Conda:-March-18,-2021)
 - [March 4, 2021](./A-Hands-On-Introduction-to-Conda:-March-4,-2021)
 - [Conda Additional Resources](./Conda-Workshop-Additional-Resources)
+- [Conda FAQs](https://github.com/nih-cfde/training-and-engagement/discussions/categories/conda-q-a) - please add to these!
 
 ## Resources for instructors
 
