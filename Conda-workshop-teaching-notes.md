@@ -35,6 +35,51 @@ Time | Duration | Section
 - **I made an environment, but the software command is not found. What's wrong?**
    - Remind participants that after they've created an environment, they still need to `conda activate` it!
 
+### Workshop exercise solutions
+
+There are many ways to solve the exercises from our workshop. Here is one approach!
+
+#### Exercise 1
+
+Input:
+```bash=
+conda search blast
+conda create -y -n exercise1 blast=2.9.0
+conda activate exercise1
+mkdir exercise1
+cd exercise1
+curl -o mouse.1.protein.faa.gz -L https://osf.io/v6j9x/download
+curl -o zebrafish.1.protein.faa.gz -L https://osf.io/68mgf/download
+gunzip *.faa.gz
+head -n 11 mouse.1.protein.faa > mm-first.faa
+makeblastdb -in zebrafish.1.protein.faa -dbtype prot
+blastp -query mm-first.faa -db zebrafish.1.protein.faa -out mm-first.x.zebrafish.txt -outfmt 6
+```
+
+Output looks like this:
+```
+YP_220550.1	NP_059331.1	69.010	313	97	0	4	316	10	322	1.24e-150	426
+YP_220551.1	NP_059332.1	44.509	346	188	3	1	344	1	344	8.62e-92	279
+YP_220551.1	NP_059341.1	24.540	163	112	3	112	263	231	393	5.15e-06	49.7
+YP_220551.1	NP_059340.1	26.804	97	65	2	98	188	200	296	0.10	35.8
+```
+
+The 3rd column has the percent of matching amino acids between the query mouse protein sequence file and the zebra fish reference database. Not surprisingly, :mouse: and :fish: are not very similar! For this particular mouse sequence, it's only 69.01% similar to the zebra fish reference.
+
+
+#### Exercise 2
+
+```bash=
+conda activate fqc
+conda list # check version
+conda update trimmomatic # should now be 0.39
+conda list --revisions
+conda install --revision 1 # want to revert back to [rev 1] which had 0.36
+conda list # now it's back to 0.36!
+```
+
+Note that conda told us that it was upgrading to 0.39 and downgrading to 0.36 - useful outputs!
+
 ## After workshop
 - Collect questions from the Zoom chat and add them to a [GitHub Discussions FAQ page](https://github.com/nih-cfde/training-and-engagement/discussions/categories/conda-q-a) to share with participants. We also post workshop notes to this [wiki page](https://github.com/nih-cfde/training-and-engagement/wiki/Introduction-to-Conda), as it is easier to find long-term.
 - Send an email with the post-workshop survey and any additional helpful links to participants
