@@ -405,7 +405,7 @@ Hint!
 
 
 - **Second**, try this example BLAST analysis in the conda environment. In this example, we are comparing the sequence similarity of a mouse protein sequence to a reference zebra fish sequence - as you might imagine, they are not that similar! 
-But for today, this exercise will demonstrate running a quick analysis in a conda environment and bonus points if you find out how similar/dissimilar they are! (More details on BLAST and what each step is for [here](https://training.nih-cfde.org/en/latest/Bioinformatics-Skills/Command-Line-BLAST/BLAST4/)). 
+But for today, this exercise will demonstrate running a quick analysis in a conda environment and bonus points if you find out how similar/dissimilar they are! (More details on BLAST and what each step is for [here](https://training.nih-cfde.org/en/latest/Bioinformatic-Analyses/BLAST-Command-Line/BLAST4/)). 
 Run each line of code below in the terminal:
 
     - Make a directory for the exercise files:
@@ -531,7 +531,7 @@ For example, select a file, click "More", click "Export":
 - **Running parts of analysis workflows in their own environment**
     - **Why**: avoid software version conflicts, easier to keep track of software/versions used for a specific analysis, easier for others to reproduce
 
-    This is a very helpful feature for workflows. For example, in [Snakemake](https://training.nih-cfde.org/en/latest/Bioinformatics-Skills/Snakemake/) workflows, you can specify that each step (called a "rule") is executed in an isolated conda environment by adding a `conda:` directive:
+    This is a very helpful feature for workflows. For example, in [Snakemake](https://training.nih-cfde.org/en/latest/General-Tools/Snakemake/) workflows, you can specify that each step (called a "rule") is executed in an isolated conda environment by adding a `conda:` directive:
     
     ```python
     rule fastqc_raw:
@@ -579,7 +579,7 @@ There are many actions you can perform with conda environments. Today we have me
 
 - [CFDE training webite](https://training.nih-cfde.org/en/latest/)
 - Common conda commands:
-    - [CFDE conda cheat sheets](https://training.nih-cfde.org/en/latest/General-Tools/Cheat-Sheets/conda_cheatsheet.html)
+    - [CFDE conda cheat sheets](https://training.nih-cfde.org/en/latest/General-Tools/Cheat-Sheets/conda_cheatsheet/)
     - [Official conda cheat sheet](https://docs.conda.io/projects/conda/en/latest/user-guide/cheatsheet.html)
 - [Workshop additional resources/FAQ](https://bit.ly/3dCZrIg)
 - [CFDE events & workshops](https://www.nih-cfde.org/events/)
