@@ -21,20 +21,21 @@ Time | Duration | Section
 11:20-11:40 | 20 mins | Exercises 
 11:40-11:45 | 5 mins | What else can we use Conda for?
 11:45-12:00 | 15 mins | Wrap up and Q&A
-      
+
+- Ask participants to fill out pre-workshop survey if not already done! 
 - If you're teaching, make sure you can *see* chat/slack notifications but that they are on silent mode.
-- Have a back up plan if your binder times out (i.e., allow for time to relaunch, or have someone else from the training team prepared to share their screen)
+- Have a back up plan if your binder times out (i.e., allow for time to relaunch, have someone else from the training team prepared to share their screen, use local RStudio)
 - Be sure to share the post-workshop survey link *before* the end of the workshop!
 
 **Some common confusions:**
 - **Why are we using RStudio to teach Conda?**
-   - We tell participants that in practice, they will likely use Conda in a terminal interface rather than RStudio, but for teaching purposes, RStudio is very helpful. We use RStudio because the binder version conveniently has a terminal interface where we can do bash scripting, and also has panels that show the workshop command script, file directory, and output plots, all in one window. Screen real estate is limited, especially when teaching virtually, so we try to limit the number of windows participants need to have open. Remember that they will also need to switch between looking at their binders and the Zoom window to follow along. 
+   - We tell participants that in practice, they will likely use Conda in a terminal interface rather than RStudio, but for teaching purposes, RStudio is very helpful. We use RStudio because the binder version conveniently has a terminal interface where we can do shell scripting, and also has panels that show the workshop command script, file directory, and output plots, all in one window. Screen real estate is limited, especially when teaching virtually, so we try to limit the number of windows participants need to have open - they will need to switch between looking at their binders and the Zoom window to follow along. 
 - **Why are we using a binder and not our local computers?**
-   - In a virtual 2-hour workshop, it is much harder to troubleshoot individual installation/set up problems. The binder provides a standardized computing environment that will 1) be the same for all participants and instructors, 2) launch from modern web browsers (i.e., Chrome, Firefox, Safari), and 3) launch regardless of participant's local computer operating system (i.e., Windows, Mac, Linux).
+   - In a virtual 2-hour workshop, it is much harder to troubleshoot individual installation/set up problems. The binder provides a standardized computing environment that will 1) be the same for all participants and instructors, 2) launch from any modern web browser (i.e., Chrome, Firefox, Safari), and 3) launch regardless of participant's local computer operating system (i.e., Windows, Mac, Linux).
 - **I made an environment, but the software command is not found. What's wrong?**
-   - Remind participants that after they've created an environment, they still need to activate it!
+   - Remind participants that after they've created an environment, they still need to `conda activate` it!
 
 ## After workshop
-- Collect questions from the Zoom chat and add them to a FAQ document to share with participants. We also post workshop notes to this wiki page, as it is easier to find long-term.
+- Collect questions from the Zoom chat and add them to a [GitHub Discussions FAQ page](https://github.com/nih-cfde/training-and-engagement/discussions/categories/conda-q-a) to share with participants. We also post workshop notes to this [wiki page](https://github.com/nih-cfde/training-and-engagement/wiki/Introduction-to-Conda), as it is easier to find long-term.
 - Send an email with the post-workshop survey and any additional helpful links to participants
 - Summarize with your team what worked and what could be improved for the next time this workshop material is taught
