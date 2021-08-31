@@ -24,7 +24,7 @@ For the workshop, you should be able to run commands in the Source panel with th
 
 ### How do I make a binder like the one used in the workshop?
 
-We used a Pangeo Binder for the workshop: https://binder.pangeo.io/
+We used a Pangeo Binder for the workshop: https://binder.pangeo.io/. Full steps [here](https://github.com/nih-cfde/training-and-engagement/wiki/Making-an-RStudio-binder).
 
 To make a binder, you need to create a [Github account](https://github.com/) and a Github repository to put files you want to use for the binder.
 
