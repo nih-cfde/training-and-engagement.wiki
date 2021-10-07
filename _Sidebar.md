@@ -10,6 +10,7 @@
      - [January 29, 2021](./A-Hands-On-Introduction-to-AWS:-January-29,-2021)
      - [December 1, 2020](./A-Hands-On-Introduction-to-AWS:-December-1,-2020)
    - [Introduction to Conda](./Introduction-to-Conda)
+     - [October 6, 2021](./A-Hands-On-Introduction-to-Conda:-October-6,-2021)
      - [July 14, 2021](./A-Hands-On-Introduction-to-Conda:-July-14,-2021)
      - [April 7, 2021](./A-Hands-On-Introduction-to-Conda:-April-7,-2021)
      - [March 18, 2021](./A-Hands-On-Introduction-to-Conda:-March-18,-2021)
