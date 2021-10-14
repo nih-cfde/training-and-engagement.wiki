@@ -149,18 +149,6 @@ experiment_info <- read.delim(file = '~/sample_details.tsv',
                               check.names=FALSE)
 ```
 
-You will see a warning message, what does that means?
-```
-Warning: 3 parsing failures.
-row col   expected    actual                             file
-  2  -- 12 columns 9 columns 'https://osf.io/pzs7g/download/'
-  3  -- 12 columns 9 columns 'https://osf.io/pzs7g/download/'
-  4  -- 12 columns 9 columns 'https://osf.io/pzs7g/download/'
-
-Warning message:
-Missing column names filled in: 'X9' [9], 'X10' [10], 'X11' [11], 'X12' [12] 
-```
-
 ### Now let's look at the data!
 
 ```r
