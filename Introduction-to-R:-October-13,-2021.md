@@ -1,7 +1,9 @@
 # Introduction to R
 
 Wednesday October 13, 2021 10am-noon PDT/ 1-3pm EDT
+
 Instructors: Saranya Canchi
+
 Helpers: Rayna Harris, Jeremy Walter
 
 Description:
