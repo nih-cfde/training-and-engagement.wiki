@@ -20,8 +20,9 @@
   - HuBMAP Tools
      - [April 28, 2021](./Introduction-to-3D-Tissue-Mapping:-April-28,-2021)
   - Introduction to R
-     - [June 2, 2021](./Introduction-to-R:-June-2,-2021)
+     - [October 13, 2021](./Introduction-to-R:-October-13,-2021)
      - [July 28, 2021](./Introduction-to-R:-July-28,-2021)
+     - [June 2, 2021](./Introduction-to-R:-June-2,-2021)
   - [Introduction to Workflows: Snakemake Part I & II](./Introduction-to-Workflows:-Snakemake-Part-I-&-II-May-12-&-14th,-2021)
   - [RNA-Seq in the Cloud](./RNA-Seq-in-the-cloud:-June-21-&-23,-2021)
 - [Training Resources Toolkit](./Training-Resources-Toolkit)
