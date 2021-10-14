@@ -464,15 +464,19 @@ ggplot(data=experiment_info_cleaned,
 ### Exercise 3
 
 - What happens if you reverse the order of the `geom_point()` and `geom_boxplot()` functions for the boxplot code above?
-   Solutions
-    Above, the points are plotted first, then the boxplot. If we reverse the order, the points will be plotted on top of the boxplot.
+   
+  Solution
+  
+  Above, the points are plotted first, then the boxplot. If we reverse the order, the points will be plotted on top of the boxplot.
   
 
 ### Exercise 4 
 
 - What happens if you use [`geom_jitter()`](https://ggplot2.tidyverse.org/reference/geom_jitter.html) instead of `geom_point()`?
-    Solutions
-    `geom_jitter()` 'jitters' or spreads the points out so they are not overlapping as much.
+   
+   Solution
+    
+   `geom_jitter()` 'jitters' or spreads the points out so they are not overlapping as much.
    
 
 ### More modifications and plot types!
