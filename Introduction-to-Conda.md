@@ -1,6 +1,6 @@
 ## Workshop notes and resource archive
 
-- [October 6, 2021](./A-Hands-On-Introduction-to-Conda:-Oct-6,-2021)
+- [October 6, 2021](./A-Hands-On-Introduction-to-Conda:-October-6,-2021)
 - [July 14, 2021](./A-Hands-On-Introduction-to-Conda:-July-14,-2021)
 - [April 7, 2021](./A-Hands-On-Introduction-to-Conda:-April-7,-2021)
 - [March 18, 2021](./A-Hands-On-Introduction-to-Conda:-March-18,-2021)
