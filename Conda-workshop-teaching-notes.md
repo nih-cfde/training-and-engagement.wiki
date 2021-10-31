@@ -1,3 +1,11 @@
+## Table of Contents
+- [Before workshop](#before-workshop)
+- [During workshop](#during-workshop)
+   - [Approximate Schedule](#approximate-schedule)
+   - [Some common confusions](#some-common-confusions)
+   - [Workshop exercise solutions](#workshop-exercise-solutions) 
+- [After workshop](#after-workshop)
+
 ## Before workshop
 - Prepare workshop binder with example code script; test that all commands run smoothly! The binder for this workshop lives [here](https://github.com/nih-cfde/training-rstudio-binder/tree/conda-workshop-march2021).
 - Prepare workshop notes in a shareable document (i.e., hackMD). Alternatively, teach from a GitHub wiki page (but it's not as easy to share links to specific sections, and lacks some of the nice aesthetic formatting that hackMD allows)
@@ -8,7 +16,7 @@
 
 ## During workshop 
 
-Approximate schedule
+### Approximate schedule
 
 *These times are designed for a 2-hour workshop, 10am-noon*
 
@@ -27,7 +35,7 @@ Time | Duration | Section
 - Have a back up plan if your binder times out (i.e., allow for time to relaunch, have someone else from the training team prepared to share their screen, use local RStudio)
 - Be sure to share the post-workshop survey link *before* the end of the workshop!
 
-**Some common confusions:**
+### Some common confusions
 - **Why are we using RStudio to teach Conda?**
    - We tell participants that in practice, they will likely use Conda in a terminal interface rather than RStudio, but for teaching purposes, RStudio is very helpful. We use RStudio because the binder version conveniently has a terminal interface where we can do shell scripting, and also has panels that show the workshop command script, file directory, and output plots, all in one window. Screen real estate is limited, especially when teaching virtually, so we try to limit the number of windows participants need to have open - they will need to switch between looking at their binders and the Zoom window to follow along. 
 - **Why are we using a binder and not our local computers?**
