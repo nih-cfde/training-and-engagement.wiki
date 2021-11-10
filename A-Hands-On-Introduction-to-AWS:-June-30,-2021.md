@@ -138,12 +138,12 @@ Checklist for hands-on walk-through
 - [ ] Edit security groups
 - [ ] Launch
 
-[Link to tutorial](https://training.nih-cfde.org/en/latest/Cloud-Platforms/Introduction_to_Amazon_Web_Services/introtoaws3.html)
+[Link to tutorial](https://training.nih-cfde.org/en/latest/Cloud-Platforms/Introduction_to_Amazon_Web_Services/introtoaws3)
 
 
 ### Connecting to instances
 
-- [ ] [Connect to the instance via the web browser](https://training.nih-cfde.org/en/latest/Cloud-Platforms/Introduction_to_Amazon_Web_Services/introtoaws4.html)
+- [ ] [Connect to the instance via the web browser](https://training.nih-cfde.org/en/latest/Cloud-Platforms/Introduction_to_Amazon_Web_Services/introtoaws4)
 
 Other ways to connect to the instance:
 
