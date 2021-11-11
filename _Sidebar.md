@@ -11,7 +11,7 @@
      - [January 29, 2021](./A-Hands-On-Introduction-to-AWS:-January-29,-2021)
      - [December 1, 2020](./A-Hands-On-Introduction-to-AWS:-December-1,-2020)
      - [AWS Helpful Links](./AWS-Helpful-Links)
-     - [AWS FAQs](https://github.com/nih-cfde/training-and-engagement/discussions/categories/aws) - We welcome you to post your questions or contribute to a discussion!
+     - [AWS FAQs](https://github.com/nih-cfde/training-and-engagement/discussions/categories/aws) 
    - [Introduction to Conda](./Introduction-to-Conda)
      - [October 6, 2021](./A-Hands-On-Introduction-to-Conda:-October-6,-2021)
      - [July 14, 2021](./A-Hands-On-Introduction-to-Conda:-July-14,-2021)
