@@ -6,8 +6,7 @@
 
 [**AWS Pre-installed Software**](https://docs.aws.amazon.com/cloudshell/latest/userguide/vm-specs.html)
 
-You can also use:
-`apt list --installed`
+- You can also use: `apt list --installed`
 
 [**Scheduling events for your AWS instance**](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/monitoring-instances-status-check_sched.html#customizing_scheduled_event_notifications)
 
