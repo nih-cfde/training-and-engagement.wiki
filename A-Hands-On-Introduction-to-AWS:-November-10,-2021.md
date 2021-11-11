@@ -1,6 +1,9 @@
 Wednesday, November 10 2021, from 10:00am - 12:00pm PDT
+
 Instructor: Saranya Canchi 
+
 Moderator: Jeremy Walter
+
 Helper: Rayna Harris
 
 ## Description
