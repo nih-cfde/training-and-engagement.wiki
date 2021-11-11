@@ -10,7 +10,7 @@
 
 [**Scheduling events for your AWS instance**](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/monitoring-instances-status-check_sched.html#customizing_scheduled_event_notifications)
 
-[**EC2 Serial Console**](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-serial-console.html)
+[**Elastic Cloud Compute (EC2) Serial Console**](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-serial-console.html)
 
 [**How to connect to added EBS volumes**](https://github.com/nih-cfde/training-and-engagement/discussions/413)
 
