@@ -9,7 +9,7 @@
 You can also use:
 `apt list --installed`
 
-[**Scheduling events for your AWS instance**0(https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/monitoring-instances-status-check_sched.html#customizing_scheduled_event_notifications)
+[**Scheduling events for your AWS instance**](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/monitoring-instances-status-check_sched.html#customizing_scheduled_event_notifications)
 
 [**EC2 Serial Console**](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ec2-serial-console.html)
 
