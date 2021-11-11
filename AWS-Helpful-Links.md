@@ -1,5 +1,9 @@
 [**How to create a IAM account**](https://github.com/nih-cfde/training-and-engagement/wiki/IAM-account-for-AWS)
 
+[**Installing Conda on AWS**](https://ngs-docs.github.io/2021-august-remote-computing/making-use-of-on-demand-cloud-computers-from-amazon-web-services.html#install-conda)
+
+[**Running Snakemake on AWS**](https://ngs-docs.github.io/2021-august-remote-computing/making-use-of-on-demand-cloud-computers-from-amazon-web-services.html#run-a-snakemake-workflow)
+
 [**Amazon Web Services (AWS) Instance Types**](https://aws.amazon.com/ec2/instance-types/)
 
 [**Which cloud for my data ?**](https://datacarpentry.org/cloud-genomics/04-which-cloud/index.html)
