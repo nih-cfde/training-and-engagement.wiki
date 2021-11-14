@@ -7,7 +7,7 @@ If you have questions or suggestions for these Conda workshop resources, submit 
 ## Table of Contents
 - [Before workshop](#before-workshop)
    - [Creating workshop notes](#creating-workshop-notes)
-   - [Preparing to teach](#preparing-to-teach-materials)
+   - [Preparing to teach materials](#preparing-to-teach-materials)
 - [During workshop](#during-workshop)
    - [Approximate Schedule](#approximate-schedule)
    - [Some common confusions](#some-common-confusions)
