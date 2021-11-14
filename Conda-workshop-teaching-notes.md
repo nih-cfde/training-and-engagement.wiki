@@ -2,7 +2,7 @@
 
 Hello! If you'd like to use our training materials to teach an Introduction to Conda workshop, read on!
 
-If you have questions/suggestions for these Conda workshop resources, submit all training suggestions via our CFDE HelpDesk: training@cfde.atlassian.net.
+If you have questions or suggestions for these Conda workshop resources, submit all training suggestions via our CFDE HelpDesk: training@cfde.atlassian.net.
 
 ## Table of Contents
 - [Before workshop](#before-workshop)
