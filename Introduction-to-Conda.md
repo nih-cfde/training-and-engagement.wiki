@@ -11,4 +11,5 @@
 ## Resources for instructors
 
 - [Conda workshop teaching notes](./Conda-workshop-teaching-notes)
+- [Template for shareable workshop notes](https://hackmd.io/iEOJg-U6QvujQTzw4wpzRg)
 - [Making an RStudio binder](./Making-an-RStudio-binder)
