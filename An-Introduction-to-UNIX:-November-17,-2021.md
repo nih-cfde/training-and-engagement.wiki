@@ -1,5 +1,3 @@
-# An Introduction to UNIX 
-
 **When:** Wednesday, November 17th from 10:00 am-12:00 pm PDT
 
 **Instructors:** Dr. Rayna Harris
