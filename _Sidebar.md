@@ -1,7 +1,7 @@
 - [Home](.)
 - [Resources for Workshop Attendees](./Resources-for-Workshop-Attendees)
 - Training Workshop Notes
-   - [Amazon Web Services](./Amazon-Web-Services)
+   - [Amazon Web Services (AWS)](./Amazon-Web-Services)
      - [November 10, 2021](./A-Hands-On-Introduction-to-AWS:-November-10,-2021)
      - [June 30, 2021](./A-Hands-On-Introduction-to-AWS:-June-30,-2021)
      - [May 05, 2021](./A-Hands-On-Introduction-to-AWS:-May-05,-2021)
@@ -26,8 +26,10 @@
      - [October 13, 2021](./Introduction-to-R:-October-13,-2021)
      - [July 28, 2021](./Introduction-to-R:-July-28,-2021)
      - [June 2, 2021](./Introduction-to-R:-June-2,-2021)
-  - [RNA-Seq in the Cloud](./RNA-Seq-in-the-cloud:-June-21-&-23,-2021)
-  - [Snakemake Part I & II](./Introduction-to-Workflows:-Snakemake-Part-I-&-II-May-12-&-14th,-2021)
+  - RNA-Seq in the Cloud
+     - [June 21 & 23, 2021](./RNA-Seq-in-the-cloud:-June-21-&-23,-2021)
+  - Snakemake Part I & II
+     - [May 12 & 14](./Introduction-to-Workflows:-Snakemake-Part-I-&-II-May-12-&-14th,-2021)
   - [UNIX](./https://github.com/nih-cfde/training-and-engagement/wiki/UNIX)
      - [November 17, 2021](https://github.com/nih-cfde/training-and-engagement/wiki/An-Introduction-to-UNIX:-November-17,-2021)
 - [Training Resources Toolkit](./Training-Resources-Toolkit)
