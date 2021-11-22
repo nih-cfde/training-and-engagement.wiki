@@ -12,7 +12,7 @@
      - [December 1, 2020](./A-Hands-On-Introduction-to-AWS:-December-1,-2020)
      - [AWS Helpful Links](./AWS-Helpful-Links)
      - [AWS FAQs](./AWS-FAQs) 
-   - [Introduction to Conda](./Introduction-to-Conda)
+   - [Conda](./Introduction-to-Conda)
      - [October 6, 2021](./A-Hands-On-Introduction-to-Conda:-October-6,-2021)
      - [July 14, 2021](./A-Hands-On-Introduction-to-Conda:-July-14,-2021)
      - [April 7, 2021](./A-Hands-On-Introduction-to-Conda:-April-7,-2021)
@@ -22,12 +22,14 @@
      - [Conda workshop teaching notes](./Conda-workshop-teaching-notes)
   - HuBMAP Tools
      - [April 28, 2021](./Introduction-to-3D-Tissue-Mapping:-April-28,-2021)
-  - Introduction to R
+  -  R
      - [October 13, 2021](./Introduction-to-R:-October-13,-2021)
      - [July 28, 2021](./Introduction-to-R:-July-28,-2021)
      - [June 2, 2021](./Introduction-to-R:-June-2,-2021)
-  - [Introduction to Workflows: Snakemake Part I & II](./Introduction-to-Workflows:-Snakemake-Part-I-&-II-May-12-&-14th,-2021)
   - [RNA-Seq in the Cloud](./RNA-Seq-in-the-cloud:-June-21-&-23,-2021)
+  - [Snakemake Part I & II](./Introduction-to-Workflows:-Snakemake-Part-I-&-II-May-12-&-14th,-2021)
+  - [UNIX](./https://github.com/nih-cfde/training-and-engagement/wiki/UNIX)
+     - [November 17, 2021](https://github.com/nih-cfde/training-and-engagement/wiki/An-Introduction-to-UNIX:-November-17,-2021)
 - [Training Resources Toolkit](./Training-Resources-Toolkit)
   - [Creating teaching videos](./Creating-teaching-videos)
   - [Making an RStudio binder](./Making-an-RStudio-binder)
