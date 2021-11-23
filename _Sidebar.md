@@ -30,7 +30,7 @@
      - [June 21 & 23, 2021](./RNA-Seq-in-the-cloud:-June-21-&-23,-2021)
   - Snakemake Part I & II
      - [May 12 & 14](./Introduction-to-Workflows:-Snakemake-Part-I-&-II-May-12-&-14th,-2021)
-  - [UNIX](./https://github.com/nih-cfde/training-and-engagement/wiki/UNIX)
+  - UNIX
      - [November 17, 2021](https://github.com/nih-cfde/training-and-engagement/wiki/An-Introduction-to-UNIX:-November-17,-2021)
 - [Training Resources Toolkit](./Training-Resources-Toolkit)
   - [Creating teaching videos](./Creating-teaching-videos)
