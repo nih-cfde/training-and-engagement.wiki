@@ -4,8 +4,6 @@
 
 **Helpers:**  Dr. Saranya Canchi and Jeremy Walter
 
-**Zoom:** https://zoom.us/j/7575820324?pwd=d2UyMEhYZGNiV3kyUFpUL1EwQmthQT09
-
 **Slides:** https://osf.io/tvnjq/
 
 **Cheatsheet:** https://training.nih-cfde.org/en/latest/General-Tools/Cheat-Sheets/bash_cheatsheet/
@@ -15,7 +13,7 @@
 
 This free 2-hour workshop introduces the UNIX command line. It was designed for scientists and clinicians who need to use cloud-based and remote computers for basic and biomedical research. 
 
-:::success
+
 #### Today's Learning Goals
 
 * Understand basic UNIX command structure 
@@ -23,13 +21,11 @@ This free 2-hour workshop introduces the UNIX command line. It was designed for 
 * Read, write, create, copy, move, and remove files
 * Understand wildcard expression 
 * Combine commands into workflows
-:::
 
 
 The lesson materials were adapted from the UC Davis Data Lab's [Intro to Cloud Computing](https://ngs-docs.github.io/2021-august-remote-computing/) workshop, Data Carpentry's [Introduction to the Command Line for Genomics](https://datacarpentry.org/shell-genomics/) lesson, and the Lab for Data Intensive Biology's [Advanced Beginner/Intermediate Shell](https://dib-training.readthedocs.io/en/pub/2016-01-13-adv-beg-shell.html) workshop. Today's workshop is designed to prepare you for taking subsequent cloud computing and bioinformatic workshops. 
 
 
-:::info
 While we wait to get started --
 
 1. :heavy_check_mark: Have you looked at the [pre-workshop resources page](https://github.com/nih-cfde/training-and-engagement/wiki/Resources-for-Workshop-Attendees)?
@@ -39,8 +35,6 @@ While we wait to get started --
 
 
 3. :hand: Raise your hand on Zoom when you've completed the pre-workshop survey.
-:::
-
 
 
 ---
@@ -65,21 +59,18 @@ React with a :heavy_check_mark: when you have a terminal window open.
 React with a :negative_squared_cross_mark: if you have issues opening a terminal.
 
 
-:::danger
+
 #### Getting help
 
 When you open up the terminal in Binder, you may see a line of text or a **prompt statement** that tells us useful things such as the name of the directory we are currently in, our username, or what computer we are currently running terminal on. Let your instructors know if you see any warning or error messages. 
 
-:::
 
 
-
-:::success
 #### Key points about the UNIX shell and terminal
 
 * A shell is a program that reads commands and runs programs.
 * We are using a remote terminal provided by myBinder.org  [![Binder](https://binder.pangeo.io/badge_logo.svg)](https://binder.pangeo.io/v2/gh/ngs-docs/2021-remote-computing-binder/stable?urlpath=rstudio)
-:::
+
 
 
  
@@ -98,7 +89,6 @@ We should note that _folders_ are called **directories** at the command line. Fo
 This Binder comes preloaded with data provided by your instructors.  _If you want to do these exercises locally, on your own computer, you can [download the data here](https://s3-us-west-1.amazonaws.com/dib-training.ucdavis.edu/shell-data.zip)._
 
 For today's lesson, we will focus on three different sets of data. `2cities` contains a compressed text file containing the book A Tale of Two Cities, `SouthParkData` contains a compressed csv file containing all the lines spoken by each character across 14 seasons. This dataset is useful for teaching UNIX commans on medium sized text data. The `data/MiSeq` directory contains FASTQ and FASTA files that are commonly used in next-generation sequencing experiments. These data are useful for teaching commonly used UNIX commands for exploring genome-scale data. 
-
 
 
 The commands `pwd` and `ls` are two simple commands that can be used to answer the two commonly asked questions "where am I?" and "what files are here?". We will use these frequently through the next sections.
@@ -176,7 +166,7 @@ ls --help
 ```
 
 
-:::warning
+
 
 #### Challenge: Multiple flags
 
@@ -185,12 +175,12 @@ You can use multiple flags or options at the same time to modify the behavior of
 1. the `-l` and the `-h` option?
 1. the `-l`, the `-h`, and the `-F` option?
 
-:::spoiler
 
+**Hint**
 1. The `-h` option makes the file size human readable, but it only noticable if you are printing the file size. 
 1. If you use both the `-h` option and the `-l` option (with`ls -lh` or `ls -l -h`), this makes the file size ‘human readable’, _i.e._ displaying something like 5.3K instead of 5369.
 1. The -F flag will class the file types by appending an identifier. This works best if there are directories present. 
-:::
+
 
 
 
@@ -219,7 +209,7 @@ Because you can change directories using either the relative or absolute path, t
 Let's return to our home directory using the `cd` command and a relative path, then print the working directory to confirm.  
 
 
-:::warning
+
 #### Challenge: Navigating with relative and absolute paths
 
 Starting from `/home/jovyan/2cities`, which of the following commands could Jovyan use to navigate to their **home directory**? 
@@ -236,7 +226,8 @@ Starting from `/home/jovyan/2cities`, which of the following commands could Jovy
 9. `cd ~/data/..`
 10. `cd ..`
 
-:::spoiler
+
+**Solution**
 
 1. No: `.` stands for the current directory, which would be `data`.
 2. Yes: `cd` without an argument will take you to the home
@@ -248,11 +239,11 @@ Starting from `/home/jovyan/2cities`, which of the following commands could Jovy
 8. No: this command would navigate into a directory `home` in the current directory if it exists.
 9. Yes: unnecessarily complicated, but correct.
 10. Yes: goes up one level.
-:::
 
 
 
-:::success
+
+
 #### Key Points
 
 |Command |Description|
@@ -269,7 +260,7 @@ Starting from `/home/jovyan/2cities`, which of the following commands could Jovy
 |`../` | directory one level up |
 
 
-:::
+
 
 
 ## 3. Reading with `head`, `cat`, `less` and `more`
@@ -287,11 +278,11 @@ cat [filename]
 less [filename]
 ```
 
-:::info
+
 
 #### Tab completion
 You can use TAB to do filename completion, so if you type `cat R` and then press your Tab key once, it will autocomplete if there is a unique match. If there is more than one match, the first Tab will do nothing, and the second will show all the possible matches.
-:::
+
 
 
 Let's navigate to the `2cities` directory and use the `head` command to view the `README.md` file. 
@@ -334,7 +325,7 @@ less book.txt
 ```
 
 
-::: success
+
 #### Key UNIX commands for viewing files
 | Command [OPTION] | Description |
 | -------- | -------- | 
@@ -342,7 +333,7 @@ less book.txt
 |`cat [filename]`| print `FILENAME`'s contents to stdout|
 |`less [filename]`|view `FILENAME` without printing  to stdout |
 | gunzip -k [filename] | uncompress a file and keep the original
-:::
+
 
 
 ## 4. Working with files and directories using `cp`, gunzip, `mv`, `mkdir` 
@@ -373,7 +364,7 @@ mv book-copy.txt book-2cities.txt
 ```
 
 
-:::warning
+
 
 ### Challenge: Creating and deleting hierarchy of directories
 
@@ -388,18 +379,16 @@ mkdir -p temp5/temp6/temp7
 
 
 
-:::spoiler Hint
+**Hint**
 
 temp2-5 all created in the working directory. temp6 is sub-directory of temp5 and temp7 is sub-directory of temp6. 
 ```
 ls -lF *
 ```
-:::
 
-::: warning
 Now, imagine you could create the perfect directory hierarchy for a project. What would it look like? Type a command or series of commands to create your ideal directory structure. Share with your group. 
 
-:::spoiler Hint
+**Hint**
 
 An example project directory could be setup like this:
 
@@ -409,22 +398,19 @@ cd awesome/
 mkdir -p data/ results/2020/ results/2021 images/ notes/
 ls *
 ```
-:::
 
-::: warning
+
+
 If you created some files or directories that you don't want, you can remove them with the `rm` and `rmdir` commands. How could you remove `temp6`
 
-:::spoiler A solutions
+**Solution**
 
 
 ```
 rm -r temp6/temp7/
 ```
-:::
 
 
-
-:::success
 
 #### Key Commands: Working with files and directories
 | Command | Description |
@@ -434,7 +420,7 @@ rm -r temp6/temp7/
 |rm [path] | removes (deletes) a file |
 |mkdir [path] | creates a new directory |
 |rmdir [path] | removees an empty  directory |
-:::
+
 
 
 
@@ -464,7 +450,7 @@ This directory contains multiple [**FASTQ** files]((https://en.wikipedia.org/wik
 A FASTQ file containing a single sequence might look like this:
 
 
-::: info
+
 An example FASTQ file
 ```
 @SEQ_ID
@@ -472,7 +458,7 @@ GATTTGGGGTTCAAAGCAGTATCGATCAAATAGTAAATCCATTTGTTCAACTCACAGTTT
 +
 !''*((((***+))%%%++)(%%%%).1***-+*''))**55CCF>>>>>>CCCCCCC65
 ```
-:::
+
 
 
 
@@ -513,7 +499,7 @@ BBBBBBBBBFFFGGGFFGGGGGGGGGGGHHHHHHHGGGHGHHHGHGGGGGGGHGGEGGFGGHGHHHHHHHHHGHHHHEHH
 
 **FASTQ** files should not be confused with **FASTA** files. FASTQ files contain information about the quality of the sequence, but FASTA files only contain the sequence and an identifier.
 
-::: info
+
 An Example FASTA file
 ```
 > SEQUENCE_1
@@ -525,7 +511,7 @@ MGQFYVMDDKKTVEQVIAEKEKEFGGKIKIVEFICFEVGEGLEKKTEDFAAEVAAQL
 SATVSEINSETDFVAKNDQFIALTKDTTAHIQSNSLQSVEELHSSTINGVKFEEYLKSQI
 ATIGENLVVRRFATLKAGANGVVNGYIHTNGRVGVVIAAACDSAEVASKSRDLLRQICMH
 ```
-:::
+
 
 Let's look at a synthetic FASTA file. 
 
@@ -553,14 +539,13 @@ Sometimes you know a file or directory exists, but you can't find it. Sometimes 
 1. `ls data/MiSeq/*fasta`
  
 
-:::spoiler
 
 1. `ls *` lists files in the working directory and 1 level down. 
 1. `ls data/*` lists files in the data directory and 1 level down. 
 1. `ls data/MiSeq/F3D*` lists files in the data/MiSeq directory that start with "F3D".
 1. `ls data/MiSeq/*fasta` lists files in the data/MiSeq directory that end with "fasta".
 
-:::
+
 
 A lot of the time we want to know if a file contains what we expect. A useful thing to do is to be able to **search the contents of files** for a particular string of characters you would like to find.  We can use the file pattern searcher `grep` to find things.
 
@@ -577,14 +562,14 @@ grep CATTAG *.fastq
 ```
 
 
-:::warning
+
 #### CHALLENGE: grep
 What line does `CATTAG` occur on in `F3D141_S207_L001_R1_001.fastq`? 
 
-:::spoiler Hint
+**Hint**
 Use `grep --help` to search for `grep` options related to line number.
 `grep -n [filename]`` will print the line number.
-:::
+
 
 How many lines are in the file total? The word count (`wc`) command will give us that answer.
 
@@ -599,14 +584,14 @@ By default, `wc` prints the characters, words, and lines in a file. To extract j
 wc -l F3D0_S188_L001_R2_001.fastq
 ```
 
-:::success
+
 #### Key Points:
 |Command|Description|
 |-|-
 |`find [filename]` | finds files with specific properties that match patterns|
 | `grep [option] [filename]`  | selects lines in files that match patterns|
 | `wc` [filename] | will print the total characters, words, and lines in a file.
-:::
+
 
 
 
@@ -718,7 +703,7 @@ cut -d, -f3 All-seasons.csv | grep $character | wc -l
 done
 ```
 
-:::success
+
 #### Key points: redirecting outputs
 
 |Command|Description|
@@ -727,7 +712,7 @@ done
 | `>`  | redirects the standard output to a new file |
 | `>>`  | append the standard output to a new or existing file|
 
-:::
+
 
 
 
@@ -772,8 +757,8 @@ commands to use to achieve a particular task. The wedbsite [Explain Shell](https
 
 
 
-::: success
+
 #### Keypoints 
 This workshop teaches a dozen commonly used UNIX commands that can be combined to perform power, reproducible bioinformatic workflows. The commands taught `pwd` `ls`  `cd` `cat` `head` `less` `cp` `mv` `rm` `mkdir` `grep` `wc` `cut` `gunzip` and `gzip` (and probably a few others).
-:::
+
 
