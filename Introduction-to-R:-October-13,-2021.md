@@ -86,7 +86,7 @@ Let's start by loading the packages we will be using!
 
 :notebook: **Please note!** 
 
-The Rstudio binder comes pre-loaded with R and the R packages we're using in today's workshop. On your local computer, you need to install [R](https://cran.r-project.org/), [Rstudio](https://www.rstudio.com/products/rstudio/download/#download), and the R packages before using them. Here's the code to install R packages:
+The RStudio binder comes pre-loaded with R and the R packages we're using in today's workshop. On your local computer, you need to install [R](https://cran.r-project.org/), [RStudio](https://www.rstudio.com/products/rstudio/download/#download), and the R packages before using them. Here's the code to install R packages:
 
 ```r
 # install
