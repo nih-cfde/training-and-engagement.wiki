@@ -9,7 +9,9 @@
 - [Conda FAQs](https://github.com/nih-cfde/training-and-engagement/discussions/categories/conda-q-a) - please add to these!
 
 ## Resources for instructors
+Read about this training module and the CFDE's workshop approach in the Journal of Open Science Education: [![DOI](https://jose.theoj.org/papers/10.21105/jose.00130/status.svg)](https://doi.org/10.21105/jose.00130)
 
 - [Conda workshop teaching notes](./Conda-workshop-teaching-notes)
 - [Template for shareable workshop notes](https://hackmd.io/iEOJg-U6QvujQTzw4wpzRg)
 - [Making an RStudio binder](./Making-an-RStudio-binder)
+
