@@ -32,10 +32,10 @@
   - Snakemake Part I & II
      - [May 12 & 14](./Introduction-to-Workflows:-Snakemake-Part-I-&-II-May-12-&-14th,-2021)
   - UNIX
-     - [December 8, 2021](https://github.com/nih-cfde/training-and-engagement/wiki/An-Introduction-to-UNIX-for-Cloud-Computing---December-8,-2021)
-     - [November 17, 2021](https://github.com/nih-cfde/training-and-engagement/wiki/An-Introduction-to-UNIX:-November-17,-2021)
+     - [Jan 19, 2022](./An-Introduction-to-UNIX-for-Remote-Computing:-January-19,-2022)
+     - [December 8, 2021](./An-Introduction-to-UNIX-for-Cloud-Computing---December-8,-2021)
+     - [November 17, 2021](./An-Introduction-to-UNIX:-November-17,-2021)
 - [Training Resources Toolkit](./Training-Resources-Toolkit)
   - [Creating teaching videos](./Creating-teaching-videos)
   - [Making an RStudio binder](./Making-an-RStudio-binder)
   - [IAM account for AWS](./IAM-account-for-AWS)
-
