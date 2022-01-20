@@ -1133,7 +1133,7 @@ history
 You can save the file in your home directory with: 
 
 ```
-history > ~/history-today.txt
+history > ~/history.txt
 ```
 
 
