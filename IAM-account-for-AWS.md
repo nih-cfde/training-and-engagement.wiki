@@ -6,13 +6,13 @@ Pre-requisites: AWS account
 
 An account alias is a way of making the URL of your sign-in page contain your organization's name (or any other sensical identifier). 
 
-- [Log in to AWS](https://aws.amazon.com/iam/) as an IAM user.
+- [Log in to AWS](https://aws.amazon.com/iam/) as an a root user.
 
 - Go to the [IAM management console](https://console.aws.amazon.com/iam/). You can also navigate to the console by clicking "Services" in the top left corner, then selecting "Security, Identity & Compliance" at the bottom of the "All Services" list.
 
 - On the IAM console page, choose Dashboard on the left navigation bar.
 
-- Find the sign-in URL at the top of the dashboard page. Our URL is customized to say `cfde-training-workshop`. Choose the "customize" button to the right of the link. (If you already have an alias and wish to edit it, you can click on the "Edit" button.) Type the name you want, then choose "Create Alias"
+- Find the sign-in URL at the top of the dashboard page. To create a custom URL with `cfde-training-workshop` click "Edit" next to "Account Alias" and paste "cfde-training-workshop". If this alias is taken, use a different alias.
 
 ![](https://i.imgur.com/xhM3cRd.png)
 
