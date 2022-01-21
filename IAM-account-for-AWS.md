@@ -83,10 +83,7 @@ Refresh the page if you don't see your newly created user group
 
 - On the Review policy page, for Name, type PowerUserExampleCorp. For Description, type Allows full access to all services except those for user management. Then choose "Create policy" to save your work.
 
-
-https://docs.aws.amazon.com/IAM/lat est/UserGuide/getting-started_create-admin-group.html
-
-
+Read more about creating your first IAM admin user and user group in [the AWS docs](https://docs.aws.amazon.com/IAM/latest/UserGuide/getting-started_create-admin-group.html).
 
 ## Step 4: Creating workshop groups
 
