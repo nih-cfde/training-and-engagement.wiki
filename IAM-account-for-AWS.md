@@ -1,4 +1,4 @@
-In this tutorial, you will learn how to set up an IAM account in AWS and add workshop participants to temporary access groups.
+In this tutorial, you will learn how to set up an  Amazon Web Services (AWS) Identity and Access Management (IAM) account and add workshop participants to temporary access groups.
 
 Pre-requisites: AWS account
 
@@ -6,8 +6,9 @@ Pre-requisites: AWS account
 
 An account alias is a way of making the URL of your sign-in page contain your organization's name (or any other sensical identifier). 
 
+- [Log in to AWS](https://aws.amazon.com/iam/) as a root user.
 
-- Sign in to your AWS account, then go to the [IAM management console](https://console.aws.amazon.com/iam/). You can find IAM under the "Security, Identity & Compliance" section of the "Services" tab.
+- Go to the [IAM management console](https://console.aws.amazon.com/iam/). You can also navigate to the console by clicking "Services" in the top left corner, then selecting "Security, Identity & Compliance" at the bottom of the "All Services" list.
 
 - On the IAM console page, choose Dashboard on the left navigation bar.
 
