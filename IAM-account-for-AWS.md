@@ -2,8 +2,6 @@ In this tutorial, you will learn how to set up an IAM account in AWS and add wor
 
 Pre-requisites: AWS account
 
-Contact: Abhijna Parigi 
-
 ## Step 1: Creating an account alias
 
 An account alias is a way of making the URL of your sign-in page contain your organization's name (or any other sensical identifier). 
