@@ -2,6 +2,7 @@
 - [Resources for Workshop Attendees](./Resources-for-Workshop-Attendees)
 - Training Workshop Notes
    - [Amazon Web Services (AWS)](./Amazon-Web-Services)
+     - [January 26, 2022](./A-Hands-on-Introduction-to-AWS-for-Cloud-Computing-January-26,-2022)
      - [December 15, 2021](./A-Hands-On-Introduction-to-AWS:-December-15,-2021)
      - [November 10, 2021](./A-Hands-On-Introduction-to-AWS:-November-10,-2021)
      - [June 30, 2021](./A-Hands-On-Introduction-to-AWS:-June-30,-2021)
@@ -32,7 +33,7 @@
   - Snakemake Part I & II
      - [May 12 & 14](./Introduction-to-Workflows:-Snakemake-Part-I-&-II-May-12-&-14th,-2021)
   - UNIX
-     - [Jan 19, 2022](./An-Introduction-to-UNIX-for-Remote-Computing:-January-19,-2022)
+     - [January 19, 2022](./An-Introduction-to-UNIX-for-Remote-Computing:-January-19,-2022)
      - [December 8, 2021](./An-Introduction-to-UNIX-for-Cloud-Computing---December-8,-2021)
      - [November 17, 2021](./An-Introduction-to-UNIX:-November-17,-2021)
 - [Training Resources Toolkit](./Training-Resources-Toolkit)
