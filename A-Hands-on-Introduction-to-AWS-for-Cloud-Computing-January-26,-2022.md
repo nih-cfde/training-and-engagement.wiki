@@ -12,7 +12,15 @@ This 2-hour hands-on tutorial will introduce you to creating a computer "in the 
 
 #### Overview
 
-[TOC]
+1. Terminology and Sign-On
+2. Launching an EC2 Instance
+3. Connecting to AWS instances
+4. Running programs at the command line
+5. Copying data from AWS instance onto your local computer
+   - Windows Users
+   - MacOS
+6. Shutting down instances
+7. Summary
 
 #### Before we start
 
