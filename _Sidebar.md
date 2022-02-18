@@ -28,6 +28,11 @@
      - [October 13, 2021](./Introduction-to-R:-October-13,-2021)
      - [July 28, 2021](./Introduction-to-R:-July-28,-2021)
      - [June 2, 2021](./Introduction-to-R:-June-2,-2021)
+- RNA-Seq Concepts, Design and Workflows
+     - [February 15, 2022](https://osf.io/kj5av/)
+     - [September 22, 2021](https://osf.io/kj5av/)
+     - [July 21, 2021](https://osf.io/kj5av/)
+     - [June 9, 2021](https://osf.io/kj5av/)
   - RNA-Seq in the Cloud
      - [June 21 & 23, 2021](./RNA-Seq-in-the-cloud:-June-21-&-23,-2021)
   - Snakemake Part I & II
