@@ -1,12 +1,12 @@
 - [Home](.)
 - [Resources for Attendees](./Resources-for-Workshop-Attendees)
 - Resources for Instructors
-    - [Creating teaching videos](./Creating-teaching-videos)
-    - [Conda additional resources](./Conda-Workshop-Additional-Resources)
-    - [Conda teaching notes](./Conda-workshop-teaching-notes)
-    - [IAM account for AWS](./IAM-account-for-AWS)
-    - [Making an RStudio binder](./Making-an-RStudio-binder)
-    - [Training resources toolkit](./Training-Resources-Toolkit)
+   - [Creating teaching videos](./Creating-teaching-videos)
+   - [Conda additional resources](./Conda-Workshop-Additional-Resources)
+   - [Conda teaching notes](./Conda-workshop-teaching-notes)
+   - [IAM account for AWS](./IAM-account-for-AWS)
+   - [Making an RStudio binder](./Making-an-RStudio-binder)
+   - [Training resources toolkit](./Training-Resources-Toolkit)
 - Training Workshop Notes
    - [Amazon Web Services (AWS)](./Amazon-Web-Services)
      - [January 26, 2022](./A-Hands-on-Introduction-to-AWS-for-Cloud-Computing-January-26,-2022)
