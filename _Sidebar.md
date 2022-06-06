@@ -24,7 +24,10 @@
      - [Conda workshop teaching notes](./Conda-workshop-teaching-notes)
   - HuBMAP Tools
      - [April 28, 2021](./Introduction-to-3D-Tissue-Mapping:-April-28,-2021)
-  -  R
+  - R
+     - [May 11, 2022](https://hackmd.io/MsWY1O9GQXGVDl2OmV2jxg)
+     - [April 27, 2022](https://hackmd.io/SnorsWTbTTyRenptpjrhww)
+     - [March 23, 2022](https://hackmd.io/exRLEzQLRRS3q6Ntm20Kcg)
      - [October 13, 2021](./Introduction-to-R:-October-13,-2021)
      - [July 28, 2021](./Introduction-to-R:-July-28,-2021)
      - [June 2, 2021](./Introduction-to-R:-June-2,-2021)
