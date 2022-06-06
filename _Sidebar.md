@@ -1,5 +1,12 @@
 - [Home](.)
-- [Resources for Workshop Attendees](./Resources-for-Workshop-Attendees)
+- [Resources for Attendees](./Resources-for-Workshop-Attendees)
+- Resources for Instructors
+    - [Creating teaching videos](./Creating-teaching-videos)
+    - [Conda additional resources](./Conda-Workshop-Additional-Resources)
+    - [Conda teaching notes](./Conda-workshop-teaching-notes)
+    - [IAM account for AWS](./IAM-account-for-AWS)
+    - [Making an RStudio binder](./Making-an-RStudio-binder)
+    - [Training resources toolkit](./Training-Resources-Toolkit)
 - Training Workshop Notes
    - [Amazon Web Services (AWS)](./Amazon-Web-Services)
      - [January 26, 2022](./A-Hands-on-Introduction-to-AWS-for-Cloud-Computing-January-26,-2022)
@@ -20,8 +27,7 @@
      - [April 7, 2021](./A-Hands-On-Introduction-to-Conda:-April-7,-2021)
      - [March 18, 2021](./A-Hands-On-Introduction-to-Conda:-March-18,-2021)
      - [March 4, 2021](./A-Hands-On-Introduction-to-Conda:-March-4,-2021)
-     - [Conda Additional Resources](./Conda-Workshop-Additional-Resources)
-     - [Conda workshop teaching notes](./Conda-workshop-teaching-notes)
+
   - HuBMAP Tools
      - [April 28, 2021](./Introduction-to-3D-Tissue-Mapping:-April-28,-2021)
   - R
@@ -44,7 +50,3 @@
      - [January 19, 2022](./An-Introduction-to-UNIX-for-Remote-Computing:-January-19,-2022)
      - [December 8, 2021](./An-Introduction-to-UNIX-for-Cloud-Computing---December-8,-2021)
      - [November 17, 2021](./An-Introduction-to-UNIX:-November-17,-2021)
-- [Training Resources Toolkit](./Training-Resources-Toolkit)
-  - [Creating teaching videos](./Creating-teaching-videos)
-  - [Making an RStudio binder](./Making-an-RStudio-binder)
-  - [IAM account for AWS](./IAM-account-for-AWS)
