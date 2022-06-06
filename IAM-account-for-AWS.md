@@ -106,7 +106,25 @@ Once your alias, admin group, and power user groups are created, you can add new
 
 - Then click "Create group" at the bottom of the page.
 
-## (Optional) Step 4b: Adding a permissions boundary
+## Step 5: Adding users 
+
+Now that you have a dedicated IAM group for your workshop, you can assign users to it.
+
+- Click on "Users" in the left navigation panel, then click on the "Add Users" button at the top of the page.
+
+- Type in the workshop participant's email address in the "User name" box. The user name must be unique -- if there is a conflict, you will be asked to select a different name.
+- Click on the "Add another user" `+` to add more workshop registrants. You can add up to 10 users at a time! 
+- Select the box next to "AWS Management Console access" and then select "Custom password". 
+- Type in a password for your workshop participants to use during sign-in.
+- Remember to **uncheck** the box next to "Users must create a new password at next sign-in Users automatically get the IAMUserChangePassword policy to allow them to change their own password". 
+
+- Then click "Next: Permissions" and check the box next to the workshop group name. 
+- Click "Next: Tags", then "Next: Review", and finally click "Create user".
+
+- Download (as a CSV) or copy the passwords for your new users and deliver them to the users securely. 
+- You must also provide your users with a link to your IAM user console page and their user names. This link can be found in the downloaded CSV file. 
+
+## (Optional) Step 5b: Adding a permissions boundary
 
 To minimize the risk of leaking credentials or creating unexpected resources, consider adding a [permission boundary](https://docs.aws.amazon.com/IAM/latest/UserGuide/access_policies_boundaries.html) to workshop IAM users. A permissions boundary is an advanced IAM feature that allows you to set bounds on what features a user can access. If a permissions boundary is set, the user can only perform actions that are allowed by both the group's IAM policies and its permissions boundaries. To set a boundary, you must create a new policy with the required bound. For example, if you wish to limit IAM users to Amazon EC2:
 
@@ -148,26 +166,6 @@ and scroll to the Permissions boundary drop-down section
 - Click on "Set boundary".
 - Select all the relevant users displayed in the list, then click "Set boundary"
 - At this time, users cannot be filtered by group. 
-
-## Step 5: Adding users 
-
-Now that you have a dedicated IAM group for your workshop, you can assign users to it.
-
-- Click on "Users" in the left navigation panel, then click on the "Add Users" button at the top of the page.
-
-- Type in the workshop participant's email address in the "User name" box. The user name must be unique -- if there is a conflict, you will be asked to select a different name.
-- Click on the "Add another user" `+` to add more workshop registrants. You can add up to 10 users at a time! 
-- Select the box next to "AWS Management Console access" and then select "Custom password". 
-- Type in a password for your workshop participants to use during sign-in.
-- Remember to **uncheck** the box next to "Users must create a new password at next sign-in Users automatically get the IAMUserChangePassword policy to allow them to change their own password". 
-
-- Then click "Next: Permissions" and check the box next to the workshop group name. 
-- Click "Next: Tags", then "Next: Review", and finally click "Create user".
-
-- Download (as a CSV) or copy the passwords for your new users and deliver them to the users securely. 
-- You must also provide your users with a link to your IAM user console page and their user names. This link can be found in the downloaded CSV file. 
-
-
 ## Step 6: Revoking privileges at the end of the workshop
 
 ### Deleting groups
